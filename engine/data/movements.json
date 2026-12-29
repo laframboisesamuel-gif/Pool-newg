@@ -1,0 +1,488 @@
+{
+ "source": "onglet 26-27, snapshot du 29 dec 2026",
+ "trades": [
+  {
+   "type": "trade",
+   "date": null,
+   "gm_a": "JÉ",
+   "gm_a_gives": [
+    "3rd pick 2027 MAX",
+    "5 crédits"
+   ],
+   "gm_b": "MAX",
+   "gm_b_gives": [
+    "3rd pick 2026 SAM"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": null,
+   "gm_a": "JÉ",
+   "gm_a_gives": [
+    "Vegas Golden Knights"
+   ],
+   "gm_b": "MARCO",
+   "gm_b_gives": [
+    "Tampas Bay Lightning",
+    "5 crédits"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": null,
+   "gm_a": "JÉ",
+   "gm_a_gives": [
+    "Rutger McGroarty",
+    "Nathan Gaucher"
+   ],
+   "gm_b": "MARCO",
+   "gm_b_gives": [
+    "Isaac Howard",
+    "5 crédits"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": null,
+   "gm_a": "RAF",
+   "gm_a_gives": [
+    "JT Miller",
+    "Cole Eiserman"
+   ],
+   "gm_b": "SAM",
+   "gm_b_gives": [
+    "2nd pick 2027 RAF",
+    "20 crédits"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": null,
+   "gm_a": "RAF",
+   "gm_a_gives": [
+    "1st pick 2027 MAX"
+   ],
+   "gm_b": "MAX",
+   "gm_b_gives": [
+    "2nd pick 2028 RAF",
+    "Brad Marchand"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": null,
+   "gm_a": "JÉ",
+   "gm_a_gives": [
+    "Aliaksei Protas"
+   ],
+   "gm_b": "MAX",
+   "gm_b_gives": [
+    "5 crédits"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": null,
+   "gm_a": "GAB",
+   "gm_a_gives": [
+    "Ryan Nugent-Hopkins",
+    "Dalibor Dvorsky",
+    "3rd pick 2027 SAM"
+   ],
+   "gm_b": "SAM",
+   "gm_b_gives": [
+    "Sidney Crosby",
+    "2nd pick 2027 GAB"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": null,
+   "gm_a": "MARCO",
+   "gm_a_gives": [
+    "Zayne Parekh",
+    "Berkly Catton",
+    "1st pick 2028 MAX",
+    "70 crédits"
+   ],
+   "gm_b": "MAX",
+   "gm_b_gives": [
+    "Jason Robertson"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": null,
+   "gm_a": "MARCO",
+   "gm_a_gives": [
+    "Erik Karlsson"
+   ],
+   "gm_b": "MAX",
+   "gm_b_gives": [
+    "Shayne Gostisbehere"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": null,
+   "gm_a": "SAM",
+   "gm_a_gives": [
+    "1st pick 2027 RAF",
+    "1st pick 2028 RAF",
+    "25 crédits"
+   ],
+   "gm_b": "RAF",
+   "gm_b_gives": [
+    "Adam Fantilli",
+    "Jonathan Lekkerimaki"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": null,
+   "gm_a": "MARCO",
+   "gm_a_gives": [
+    "3 crédits"
+   ],
+   "gm_b": "ALEX",
+   "gm_b_gives": [
+    "Conditions futures"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": "2026-10-06",
+   "gm_a": "MARCO",
+   "gm_a_gives": [
+    "Yaroslav Askarov"
+   ],
+   "gm_b": "MAX",
+   "gm_b_gives": [
+    "3rd pick 2027  MARCO"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": "2026-10-19",
+   "gm_a": "DAN",
+   "gm_a_gives": [
+    "5 crédits",
+    "Kevin Fiala (LTIR)"
+   ],
+   "gm_b": "MARCO",
+   "gm_b_gives": [
+    "Noah Dobson"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": "2026-10-20",
+   "gm_a": "ALEX",
+   "gm_a_gives": [
+    "Vince Dunn"
+   ],
+   "gm_b": "RAF",
+   "gm_b_gives": [
+    "Thomas Harley"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": "2026-10-21",
+   "gm_a": "MAX",
+   "gm_a_gives": [
+    "David Pastrnak"
+   ],
+   "gm_b": "RAF",
+   "gm_b_gives": [
+    "Logan Cooley",
+    "2nd pick 2028 RAF",
+    "100 crédits"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": "2026-10-29",
+   "gm_a": "RAF",
+   "gm_a_gives": [
+    "20 crédits"
+   ],
+   "gm_b": "SAM",
+   "gm_b_gives": [
+    "Change up"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": "2026-10-29",
+   "gm_a": "RAF",
+   "gm_a_gives": [
+    "Brandon Bussi",
+    "2nd pick 2027 JÉ"
+   ],
+   "gm_b": "JÉ",
+   "gm_b_gives": [
+    "Connor Hellebuyck"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": "2026-10-30",
+   "gm_a": "JÉ",
+   "gm_a_gives": [
+    "Dylan Larkin",
+    "Alexander Zharovsky",
+    "1st pick 2027 GAB"
+   ],
+   "gm_b": "GAB",
+   "gm_b_gives": [
+    "Matthew Tkachuk",
+    "2nd pick 2027 MAX"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": "2026-11-13",
+   "gm_a": "ALEX",
+   "gm_a_gives": [
+    "20 crédits"
+   ],
+   "gm_b": "DAN",
+   "gm_b_gives": [
+    "1 change up"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": "2026-11-18",
+   "gm_a": "ALEX",
+   "gm_a_gives": [
+    "Robert Thomas",
+    "Trevor Connelly",
+    "Matvei Gridin",
+    "1st pick MAX 2028",
+    "40 crédits",
+    "2nd pick MARCO 2028 si Carlsson 90+ et Thomas <82 et Connelly/Gridin <75"
+   ],
+   "gm_b": "MARCO",
+   "gm_b_gives": [
+    "Leo Carlsson"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": "2026-11-18",
+   "gm_a": "RAF",
+   "gm_a_gives": [
+    "Dmitri Voronkov",
+    "2nd pick MAX 2027",
+    "15 crédits"
+   ],
+   "gm_b": "GAB",
+   "gm_b_gives": [
+    "Mark Stone",
+    "1 change up",
+    "Egor Chinakhov"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": "2026-11-19",
+   "gm_a": "MARCO",
+   "gm_a_gives": [
+    "10 crédits"
+   ],
+   "gm_b": "RAF",
+   "gm_b_gives": [
+    "Dylan Cozens"
+   ]
+  },
+  {
+   "type": "trade",
+   "date": "2026-12-11",
+   "gm_a": "RAF",
+   "gm_a_gives": [
+    "2 crédits"
+   ],
+   "gm_b": "MARCO",
+   "gm_b_gives": [
+    "Noah Dobson"
+   ]
+  }
+ ],
+ "change_ups": [
+  {
+   "type": "change_up",
+   "date": "2026-10-04",
+   "gm": "DAN",
+   "in": "Matty Beniers",
+   "out": "Aleksander Barkov",
+   "date_originale": "2026-10-05",
+   "ajustement": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-10-13",
+   "gm": "DAN",
+   "in": "Jacob Fowler",
+   "out": "Igor Shesterkin"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-10-15",
+   "gm": "MAX",
+   "in": "John Carlson",
+   "out": "Josh Morrissey"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-10-19",
+   "gm": "MARCO",
+   "in": "Noah Dobson",
+   "out": "Axel Sandin-Pellikka"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-10-23",
+   "gm": "SAM",
+   "in": "Jack Quinn",
+   "out": "Nick Suzuki"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-10-24",
+   "gm": "MAX",
+   "in": "David Pastrnak",
+   "out": "Adrian Kempe"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-10-29",
+   "gm": "JÉ",
+   "in": "Connor Bedard",
+   "out": "Trevor Zegras"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-10-26",
+   "gm": "GAB",
+   "in": "Jake Oettinger",
+   "out": "Logan Thompson",
+   "date_originale": "2026-10-29",
+   "ajustement": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-10-29",
+   "gm": "SAM",
+   "in": "Jordan Kyrou",
+   "out": "Travis Konecny",
+   "date_originale": "2026-10-30",
+   "ajustement": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-10-29",
+   "gm": "SAM",
+   "in": "Kent Johnson",
+   "out": "Kirill Marchenko",
+   "date_originale": "2026-10-30",
+   "ajustement": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-11-03",
+   "gm": "RAF",
+   "in": "Jonathan Lekkerimaki",
+   "out": "Zach Hyman"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-11-05",
+   "gm": "GAB",
+   "in": "Ryan Nugent-Hopkins",
+   "out": "Ivar Stenberg"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-11-12",
+   "gm": "JÉ",
+   "in": "Trevor Zegras",
+   "out": "Dylan Larkin"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-11-03",
+   "gm": "MARCO",
+   "in": "Jackson Blake",
+   "out": "Patrick Kane",
+   "date_originale": "2026-11-16",
+   "ajustement": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-11-18",
+   "gm": "GAB",
+   "in": "Mark Stone",
+   "out": "Nathan MacKinnon"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-11-20",
+   "gm": "JÉ",
+   "in": "Roope Hintz",
+   "out": "Connor Bedard"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-11-25",
+   "gm": "DAN",
+   "in": "Aleksander Barkov",
+   "out": "Josh Doan",
+   "date_originale": "2026-11-26",
+   "ajustement": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-11-28",
+   "gm": "SAM",
+   "in": "Nick Suzuki",
+   "out": "Jordan Kyrou"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-12-11",
+   "gm": "MARCO",
+   "in": "Morgan Geekie",
+   "out": "Ivan Demidov"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-12-20",
+   "gm": "MAX",
+   "in": "Adrian Kempe",
+   "out": "Mikko Rantanen"
+  },
+  {
+   "type": "change_up",
+   "date": "2026-12-21",
+   "gm": "GAB",
+   "in": "Ivar Stenberg",
+   "out": "Ryan Nugent-Hopkins"
+  }
+ ],
+ "waivers": [
+  {
+   "type": "waiver_unclaimed",
+   "date": "2026-11-12",
+   "player": "Tom Wilson",
+   "gm": ""
+  },
+  {
+   "type": "waiver_unclaimed",
+   "date": "2026-12-01",
+   "player": "Victor Hedman",
+   "gm": ""
+  }
+ ]
+}

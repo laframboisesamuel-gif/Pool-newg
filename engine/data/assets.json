@@ -1,0 +1,1893 @@
+{
+ "as_of": "2026-12-29",
+ "source": "snapshots Sheets locaux du 29 dec 2026 (3 h)",
+ "cap_m": 156.0,
+ "gms": {
+  "Dan": {
+   "team": "Colorado",
+   "team_abbr": "COL",
+   "masse_m": 143.5,
+   "credits_2027": 257,
+   "change_ups_used": 3,
+   "change_ups_total": 6,
+   "roster": {
+    "on_ice": [
+     {
+      "player": "Jakob Chychrun",
+      "nhl_id": 8479345,
+      "pos": "D",
+      "salary_m": 9.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Mikhail Sergachev",
+      "nhl_id": 8479410,
+      "pos": "D",
+      "salary_m": 8.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Moritz Seider",
+      "nhl_id": 8481542,
+      "pos": "D",
+      "salary_m": 8.6,
+      "status": "on_ice"
+     },
+     {
+      "player": "Aleksander Barkov",
+      "nhl_id": 8477493,
+      "pos": "F",
+      "salary_m": 10.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Dylan Guenther",
+      "nhl_id": 8482699,
+      "pos": "F",
+      "salary_m": 7.1,
+      "status": "on_ice"
+     },
+     {
+      "player": "John Tavares",
+      "nhl_id": 8475166,
+      "pos": "F",
+      "salary_m": 4.4,
+      "status": "on_ice"
+     },
+     {
+      "player": "Juraj Slafkovský",
+      "nhl_id": 8483515,
+      "pos": "F",
+      "salary_m": 7.6,
+      "status": "on_ice"
+     },
+     {
+      "player": "Leon Draisaitl",
+      "nhl_id": 8477934,
+      "pos": "F",
+      "salary_m": 14.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Logan Stankoven",
+      "nhl_id": 8482702,
+      "pos": "F",
+      "salary_m": 6.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Matty Beniers",
+      "nhl_id": 8482665,
+      "pos": "F",
+      "salary_m": 7.1,
+      "status": "on_ice"
+     },
+     {
+      "player": "Mika Zibanejad",
+      "nhl_id": 8476459,
+      "pos": "F",
+      "salary_m": 8.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Nikolaj Ehlers",
+      "nhl_id": 8477940,
+      "pos": "F",
+      "salary_m": 8.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Steven Stamkos",
+      "nhl_id": 8474564,
+      "pos": "F",
+      "salary_m": 8.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jacob Fowler",
+      "nhl_id": 8484170,
+      "pos": "G",
+      "salary_m": 0.9,
+      "status": "on_ice"
+     }
+    ],
+    "bench": [
+     {
+      "player": "Olen Zellweger",
+      "nhl_id": 8482803,
+      "pos": "D",
+      "salary_m": 3.1,
+      "status": "bench"
+     },
+     {
+      "player": "Frank Nazar",
+      "nhl_id": 8483493,
+      "pos": "F",
+      "salary_m": 6.6,
+      "status": "bench"
+     },
+     {
+      "player": "Josh Doan",
+      "nhl_id": 8482659,
+      "pos": "F",
+      "salary_m": 7.0,
+      "status": "bench"
+     },
+     {
+      "player": "Mason McTavish",
+      "nhl_id": 8482745,
+      "pos": "F",
+      "salary_m": 7.0,
+      "status": "bench"
+     },
+     {
+      "player": "Igor Shesterkin",
+      "nhl_id": 8478048,
+      "pos": "G",
+      "salary_m": 11.6,
+      "status": "bench"
+     }
+    ],
+    "ltir": [
+     {
+      "player": "Kevin Fiala",
+      "nhl_id": 8477942,
+      "salary_m": 7.9,
+      "status": "LTIR"
+     }
+    ]
+   },
+   "picks": [
+    {
+     "year": 2027,
+     "round": 1,
+     "original_owner": "MARCO",
+     "current_owner": "DAN"
+    },
+    {
+     "year": 2027,
+     "round": 3,
+     "original_owner": "DAN",
+     "current_owner": "DAN"
+    },
+    {
+     "year": 2028,
+     "round": 1,
+     "original_owner": "DAN",
+     "current_owner": "DAN"
+    },
+    {
+     "year": 2028,
+     "round": 2,
+     "original_owner": "DAN",
+     "current_owner": "DAN"
+    },
+    {
+     "year": 2028,
+     "round": 3,
+     "original_owner": "DAN",
+     "current_owner": "DAN"
+    }
+   ]
+  },
+  "Gab": {
+   "team": "Montréal",
+   "team_abbr": "MTL",
+   "masse_m": 153.2,
+   "credits_2027": 91,
+   "change_ups_used": 4,
+   "change_ups_total": 6,
+   "roster": {
+    "on_ice": [
+     {
+      "player": "Cale Makar",
+      "nhl_id": 8480069,
+      "pos": "D",
+      "salary_m": 9.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Matthew Schaefer",
+      "nhl_id": 8485366,
+      "pos": "D",
+      "salary_m": 1.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Roman Josi",
+      "nhl_id": 8474600,
+      "pos": "D",
+      "salary_m": 9.1,
+      "status": "on_ice"
+     },
+     {
+      "player": "Auston Matthews",
+      "nhl_id": 8479318,
+      "pos": "F",
+      "salary_m": 13.3,
+      "status": "on_ice"
+     },
+     {
+      "player": "Ivar Stenberg",
+      "nhl_id": 8486103,
+      "pos": "F",
+      "salary_m": 1.1,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jake Guentzel",
+      "nhl_id": 8477404,
+      "pos": "F",
+      "salary_m": 9.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Kirill Kaprizov",
+      "nhl_id": 8478864,
+      "pos": "F",
+      "salary_m": 17.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Kyle Connor",
+      "nhl_id": 8478398,
+      "pos": "F",
+      "salary_m": 12.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Mark Stone",
+      "nhl_id": 8475913,
+      "pos": "F",
+      "salary_m": 9.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Martin Necas",
+      "nhl_id": 8480039,
+      "pos": "F",
+      "salary_m": 11.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Matthew Tkachuk",
+      "nhl_id": 8479314,
+      "pos": "F",
+      "salary_m": 9.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Nick Schmaltz",
+      "nhl_id": 8477951,
+      "pos": "F",
+      "salary_m": 8.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Sebastian Aho",
+      "nhl_id": 8478427,
+      "pos": "F",
+      "salary_m": 9.8,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jake Oettinger",
+      "nhl_id": 8479979,
+      "pos": "G",
+      "salary_m": 8.3,
+      "status": "on_ice"
+     }
+    ],
+    "bench": [
+     {
+      "player": "Brandon Montour",
+      "nhl_id": 8477986,
+      "pos": "D",
+      "salary_m": 7.1,
+      "status": "bench"
+     },
+     {
+      "player": "Egor Chinakhov",
+      "nhl_id": 8482475,
+      "pos": "F",
+      "salary_m": 6.3,
+      "status": "bench"
+     },
+     {
+      "player": "James Hagens",
+      "nhl_id": 8485395,
+      "pos": "F",
+      "salary_m": 1.0,
+      "status": "bench"
+     },
+     {
+      "player": "Ryan Nugent-Hopkins",
+      "nhl_id": 8476454,
+      "pos": "F",
+      "salary_m": 5.1,
+      "status": "bench"
+     },
+     {
+      "player": "Logan Thompson",
+      "nhl_id": 8480313,
+      "pos": "G",
+      "salary_m": 5.9,
+      "status": "bench"
+     }
+    ],
+    "ltir": [
+     {
+      "player": "Nathan Mackinnon",
+      "nhl_id": 8477492,
+      "salary_m": 12.6,
+      "status": "LTIR"
+     }
+    ]
+   },
+   "picks": [
+    {
+     "year": 2027,
+     "round": 3,
+     "original_owner": "GAB",
+     "current_owner": "GAB"
+    },
+    {
+     "year": 2027,
+     "round": 3,
+     "original_owner": "SAM",
+     "current_owner": "GAB"
+    },
+    {
+     "year": 2028,
+     "round": 1,
+     "original_owner": "GAB",
+     "current_owner": "GAB"
+    },
+    {
+     "year": 2028,
+     "round": 2,
+     "original_owner": "GAB",
+     "current_owner": "GAB"
+    },
+    {
+     "year": 2028,
+     "round": 3,
+     "original_owner": "GAB",
+     "current_owner": "GAB"
+    }
+   ]
+  },
+  "Jé": {
+   "team": "Vegas",
+   "team_abbr": "VGK",
+   "masse_m": 151.0,
+   "credits_2027": 156,
+   "change_ups_used": 3,
+   "change_ups_total": 5,
+   "roster": {
+    "on_ice": [
+     {
+      "player": "Charlie McAvoy",
+      "nhl_id": 8479325,
+      "pos": "D",
+      "salary_m": 9.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Miro Heiskanen",
+      "nhl_id": 8480036,
+      "pos": "D",
+      "salary_m": 8.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Rasmus Dahlin",
+      "nhl_id": 8480839,
+      "pos": "D",
+      "salary_m": 11.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Bo Horvat",
+      "nhl_id": 8477500,
+      "pos": "F",
+      "salary_m": 8.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Cole Caufield",
+      "nhl_id": 8481540,
+      "pos": "F",
+      "salary_m": 7.9,
+      "status": "on_ice"
+     },
+     {
+      "player": "Dylan Strome",
+      "nhl_id": 8478440,
+      "pos": "F",
+      "salary_m": 5.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Easton Cowan",
+      "nhl_id": 8484158,
+      "pos": "F",
+      "salary_m": 1.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Gabriel Vilardi",
+      "nhl_id": 8480014,
+      "pos": "F",
+      "salary_m": 7.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Lucas Raymond",
+      "nhl_id": 8482078,
+      "pos": "F",
+      "salary_m": 8.1,
+      "status": "on_ice"
+     },
+     {
+      "player": "Mark Scheifele",
+      "nhl_id": 8476460,
+      "pos": "F",
+      "salary_m": 8.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Roope Hintz",
+      "nhl_id": 8478449,
+      "pos": "F",
+      "salary_m": 8.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Trevor Zegras",
+      "nhl_id": 8481533,
+      "pos": "F",
+      "salary_m": 9.1,
+      "status": "on_ice"
+     },
+     {
+      "player": "William Nylander",
+      "nhl_id": 8477939,
+      "pos": "F",
+      "salary_m": 11.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Connor Hellebuyck",
+      "nhl_id": 8476945,
+      "pos": "G",
+      "salary_m": 8.5,
+      "status": "on_ice"
+     }
+    ],
+    "bench": [
+     {
+      "player": "Brandt Clarke",
+      "nhl_id": 8482730,
+      "pos": "D",
+      "salary_m": 7.4,
+      "status": "bench"
+     },
+     {
+      "player": "Aliaksei Protas",
+      "nhl_id": 8481656,
+      "pos": "F",
+      "salary_m": 3.4,
+      "status": "bench"
+     },
+     {
+      "player": "Connor Bedard",
+      "nhl_id": 8484144,
+      "pos": "F",
+      "salary_m": 15.0,
+      "status": "bench"
+     },
+     {
+      "player": "Dylan Larkin",
+      "nhl_id": 8477946,
+      "pos": "F",
+      "salary_m": 8.7,
+      "status": "bench"
+     },
+     {
+      "player": "Maxim Shabanov",
+      "nhl_id": 8485702,
+      "pos": "F",
+      "salary_m": 1.6,
+      "status": "bench"
+     },
+     {
+      "player": "Carter Hart",
+      "nhl_id": 8479394,
+      "pos": "G",
+      "salary_m": 2.0,
+      "status": "bench"
+     }
+    ],
+    "ltir": []
+   },
+   "picks": [
+    {
+     "year": 2027,
+     "round": 1,
+     "original_owner": "JÉ",
+     "current_owner": "JÉ"
+    },
+    {
+     "year": 2027,
+     "round": 1,
+     "original_owner": "GAB",
+     "current_owner": "JÉ"
+    },
+    {
+     "year": 2027,
+     "round": 3,
+     "original_owner": "MAX",
+     "current_owner": "JÉ"
+    },
+    {
+     "year": 2027,
+     "round": 4,
+     "original_owner": "JÉ",
+     "current_owner": "JÉ"
+    },
+    {
+     "year": 2028,
+     "round": 1,
+     "original_owner": "JÉ",
+     "current_owner": "JÉ"
+    },
+    {
+     "year": 2028,
+     "round": 3,
+     "original_owner": "JÉ",
+     "current_owner": "JÉ"
+    }
+   ]
+  },
+  "Marco": {
+   "team": "San Jose",
+   "team_abbr": "SJS",
+   "masse_m": 121.8,
+   "credits_2027": 84,
+   "change_ups_used": 3,
+   "change_ups_total": 5,
+   "roster": {
+    "on_ice": [
+     {
+      "player": "Cole Hutson",
+      "nhl_id": 8484873,
+      "pos": "D",
+      "salary_m": 1.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Erik Karlsson",
+      "nhl_id": 8474578,
+      "pos": "D",
+      "salary_m": 11.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Lane Hutson",
+      "nhl_id": 8483457,
+      "pos": "D",
+      "salary_m": 8.9,
+      "status": "on_ice"
+     },
+     {
+      "player": "Elias Pettersson",
+      "nhl_id": 8480012,
+      "pos": "F",
+      "salary_m": 11.6,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jackson Blake",
+      "nhl_id": 8482809,
+      "pos": "F",
+      "salary_m": 5.1,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jesper Bratt",
+      "nhl_id": 8479407,
+      "pos": "F",
+      "salary_m": 7.9,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jimmy Snuggerud",
+      "nhl_id": 8483516,
+      "pos": "F",
+      "salary_m": 1.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Leo Carlsson",
+      "nhl_id": 8484153,
+      "pos": "F",
+      "salary_m": 18.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Matt Boldy",
+      "nhl_id": 8481557,
+      "pos": "F",
+      "salary_m": 7.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Morgan Geekie",
+      "nhl_id": 8479987,
+      "pos": "F",
+      "salary_m": 5.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Nico Hischier",
+      "nhl_id": 8480002,
+      "pos": "F",
+      "salary_m": 7.3,
+      "status": "on_ice"
+     },
+     {
+      "player": "Will Smith",
+      "nhl_id": 8484227,
+      "pos": "F",
+      "salary_m": 1.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Zach Benson",
+      "nhl_id": 8484145,
+      "pos": "F",
+      "salary_m": 7.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jesper Wallstedt",
+      "nhl_id": 8482661,
+      "pos": "G",
+      "salary_m": 2.2,
+      "status": "on_ice"
+     }
+    ],
+    "bench": [
+     {
+      "player": "Axel Sandin-Pellikka",
+      "nhl_id": 8484223,
+      "pos": "D",
+      "salary_m": 1.0,
+      "status": "bench"
+     },
+     {
+      "player": "Noah Dobson",
+      "nhl_id": 8480865,
+      "pos": "D",
+      "salary_m": 9.5,
+      "status": "bench"
+     },
+     {
+      "player": "Ivan Demidov",
+      "nhl_id": 8484984,
+      "pos": "F",
+      "salary_m": 1.0,
+      "status": "bench"
+     },
+     {
+      "player": "Marco Rossi",
+      "nhl_id": 8482079,
+      "pos": "F",
+      "salary_m": 5.0,
+      "status": "bench"
+     },
+     {
+      "player": "Patrick Kane",
+      "nhl_id": 8474141,
+      "pos": "F",
+      "salary_m": 8.0,
+      "status": "bench"
+     },
+     {
+      "player": "Yaroslav Askarov",
+      "nhl_id": 8482137,
+      "pos": "G",
+      "salary_m": 2.0,
+      "status": "bench"
+     }
+    ],
+    "ltir": [
+     {
+      "player": "Brock Faber",
+      "nhl_id": 8482122,
+      "salary_m": 8.5,
+      "status": "LTIR"
+     }
+    ]
+   },
+   "picks": [
+    {
+     "year": 2027,
+     "round": 2,
+     "original_owner": "DAN",
+     "current_owner": "MARCO"
+    },
+    {
+     "year": 2027,
+     "round": 2,
+     "original_owner": "MARCO",
+     "current_owner": "MARCO"
+    },
+    {
+     "year": 2028,
+     "round": 1,
+     "original_owner": "MARCO",
+     "current_owner": "MARCO"
+    },
+    {
+     "year": 2028,
+     "round": 2,
+     "original_owner": "MARCO",
+     "current_owner": "MARCO"
+    },
+    {
+     "year": 2028,
+     "round": 3,
+     "original_owner": "MARCO",
+     "current_owner": "MARCO"
+    }
+   ]
+  },
+  "Max": {
+   "team": "Minnesota",
+   "team_abbr": "MIN",
+   "masse_m": 155.9,
+   "credits_2027": 110,
+   "change_ups_used": 3,
+   "change_ups_total": 5,
+   "roster": {
+    "on_ice": [
+     {
+      "player": "John Carlson",
+      "nhl_id": 8474590,
+      "pos": "D",
+      "salary_m": 8.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Quinn Hughes",
+      "nhl_id": 8480800,
+      "pos": "D",
+      "salary_m": 7.9,
+      "status": "on_ice"
+     },
+     {
+      "player": "Shayne Gostisbehere",
+      "nhl_id": 8476906,
+      "pos": "D",
+      "salary_m": 3.2,
+      "status": "on_ice"
+     },
+     {
+      "player": "Adrian Kempe",
+      "nhl_id": 8477960,
+      "pos": "F",
+      "salary_m": 10.6,
+      "status": "on_ice"
+     },
+     {
+      "player": "Artemi Panarin",
+      "nhl_id": 8478550,
+      "pos": "F",
+      "salary_m": 11.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Brandon Hagel",
+      "nhl_id": 8479542,
+      "pos": "F",
+      "salary_m": 6.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Clayton Keller",
+      "nhl_id": 8479343,
+      "pos": "F",
+      "salary_m": 7.2,
+      "status": "on_ice"
+     },
+     {
+      "player": "David Pastrnak",
+      "nhl_id": 8477956,
+      "pos": "F",
+      "salary_m": 11.3,
+      "status": "on_ice"
+     },
+     {
+      "player": "Filip Forsberg",
+      "nhl_id": 8476887,
+      "pos": "F",
+      "salary_m": 8.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jack Hughes",
+      "nhl_id": 8481559,
+      "pos": "F",
+      "salary_m": 8.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jason Robertson",
+      "nhl_id": 8480027,
+      "pos": "F",
+      "salary_m": 12.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Tim Stützle",
+      "nhl_id": 8482116,
+      "pos": "F",
+      "salary_m": 8.4,
+      "status": "on_ice"
+     },
+     {
+      "player": "Wyatt Johnston",
+      "nhl_id": 8482740,
+      "pos": "F",
+      "salary_m": 8.4,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jeremy Swayman",
+      "nhl_id": 8480280,
+      "pos": "G",
+      "salary_m": 8.3,
+      "status": "on_ice"
+     }
+    ],
+    "bench": [
+     {
+      "player": "Josh Morrissey",
+      "nhl_id": 8477504,
+      "pos": "D",
+      "salary_m": 6.3,
+      "status": "bench"
+     },
+     {
+      "player": "Luke Hughes",
+      "nhl_id": 8482684,
+      "pos": "D",
+      "salary_m": 9.0,
+      "status": "bench"
+     },
+     {
+      "player": "Luke Evangelista",
+      "nhl_id": 8482146,
+      "pos": "F",
+      "salary_m": 3.0,
+      "status": "bench"
+     },
+     {
+      "player": "Mikko Rantanen",
+      "nhl_id": 8478420,
+      "pos": "F",
+      "salary_m": 12.0,
+      "status": "bench"
+     },
+     {
+      "player": "Roman Kantserov",
+      "nhl_id": 8484390,
+      "pos": "F",
+      "salary_m": 1.1,
+      "status": "bench"
+     },
+     {
+      "player": "Jet Greaves",
+      "nhl_id": 8482982,
+      "pos": "G",
+      "salary_m": 5.0,
+      "status": "bench"
+     }
+    ],
+    "ltir": [
+     {
+      "player": "Filip Gustavsson",
+      "nhl_id": 8479406,
+      "salary_m": 6.8,
+      "status": "LTIR"
+     },
+     {
+      "player": "Brad Marchand",
+      "nhl_id": 8473419,
+      "salary_m": 5.3,
+      "status": "LTIR"
+     }
+    ]
+   },
+   "picks": [
+    {
+     "year": 2027,
+     "round": 3,
+     "original_owner": "JÉ",
+     "current_owner": "MAX"
+    },
+    {
+     "year": 2027,
+     "round": 3,
+     "original_owner": "MARCO",
+     "current_owner": "MAX"
+    },
+    {
+     "year": 2028,
+     "round": 2,
+     "original_owner": "MAX",
+     "current_owner": "MAX"
+    },
+    {
+     "year": 2028,
+     "round": 3,
+     "original_owner": "MAX",
+     "current_owner": "MAX"
+    }
+   ]
+  },
+  "Sam": {
+   "team": "Dallas",
+   "team_abbr": "DAL",
+   "masse_m": 154.1,
+   "credits_2027": 205,
+   "change_ups_used": 4,
+   "change_ups_total": 6,
+   "roster": {
+    "on_ice": [
+     {
+      "player": "Adam Fox",
+      "nhl_id": 8479323,
+      "pos": "D",
+      "salary_m": 9.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Evan Bouchard",
+      "nhl_id": 8480803,
+      "pos": "D",
+      "salary_m": 10.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Zach Werenski",
+      "nhl_id": 8478460,
+      "pos": "D",
+      "salary_m": 9.6,
+      "status": "on_ice"
+     },
+     {
+      "player": "Connor McDavid",
+      "nhl_id": 8478402,
+      "pos": "F",
+      "salary_m": 12.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jack Eichel",
+      "nhl_id": 8478403,
+      "pos": "F",
+      "salary_m": 13.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jack Quinn",
+      "nhl_id": 8482097,
+      "pos": "F",
+      "salary_m": 3.4,
+      "status": "on_ice"
+     },
+     {
+      "player": "Kent Johnson",
+      "nhl_id": 8482660,
+      "pos": "F",
+      "salary_m": 1.8,
+      "status": "on_ice"
+     },
+     {
+      "player": "Mitch Marner",
+      "nhl_id": 8478483,
+      "pos": "F",
+      "salary_m": 12.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Nick Suzuki",
+      "nhl_id": 8480018,
+      "pos": "F",
+      "salary_m": 7.9,
+      "status": "on_ice"
+     },
+     {
+      "player": "Nikita Kucherov",
+      "nhl_id": 8476453,
+      "pos": "F",
+      "salary_m": 9.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Sam Reinhart",
+      "nhl_id": 8477933,
+      "pos": "F",
+      "salary_m": 8.6,
+      "status": "on_ice"
+     },
+     {
+      "player": "Sidney Crosby",
+      "nhl_id": 8471675,
+      "pos": "F",
+      "salary_m": 8.7,
+      "status": "on_ice"
+     },
+     {
+      "player": "Tage Thompson",
+      "nhl_id": 8479420,
+      "pos": "F",
+      "salary_m": 7.1,
+      "status": "on_ice"
+     },
+     {
+      "player": "Andrei Vasilevskiy",
+      "nhl_id": 8476883,
+      "pos": "G",
+      "salary_m": 9.5,
+      "status": "on_ice"
+     }
+    ],
+    "bench": [
+     {
+      "player": "Shea Theodore",
+      "nhl_id": 8477447,
+      "pos": "D",
+      "salary_m": 7.4,
+      "status": "bench"
+     },
+     {
+      "player": "Ilya Protas",
+      "nhl_id": 8484999,
+      "pos": "F",
+      "salary_m": 0.9,
+      "status": "bench"
+     },
+     {
+      "player": "Jordan Kyrou",
+      "nhl_id": 8479385,
+      "pos": "F",
+      "salary_m": 8.1,
+      "status": "bench"
+     },
+     {
+      "player": "Kirill Marchenko",
+      "nhl_id": 8480893,
+      "pos": "F",
+      "salary_m": 3.9,
+      "status": "bench"
+     },
+     {
+      "player": "Travis Konecny",
+      "nhl_id": 8478439,
+      "pos": "F",
+      "salary_m": 8.8,
+      "status": "bench"
+     },
+     {
+      "player": "Jakub Dobes",
+      "nhl_id": 8482487,
+      "pos": "G",
+      "salary_m": 1.0,
+      "status": "bench"
+     }
+    ],
+    "ltir": []
+   },
+   "picks": [
+    {
+     "year": 2027,
+     "round": 1,
+     "original_owner": "DAN",
+     "current_owner": "SAM"
+    },
+    {
+     "year": 2027,
+     "round": 1,
+     "original_owner": "RAF",
+     "current_owner": "SAM"
+    },
+    {
+     "year": 2027,
+     "round": 1,
+     "original_owner": "SAM",
+     "current_owner": "SAM"
+    },
+    {
+     "year": 2027,
+     "round": 2,
+     "original_owner": "RAF",
+     "current_owner": "SAM"
+    },
+    {
+     "year": 2027,
+     "round": 2,
+     "original_owner": "GAB",
+     "current_owner": "SAM"
+    },
+    {
+     "year": 2027,
+     "round": 2,
+     "original_owner": "SAM",
+     "current_owner": "SAM"
+    },
+    {
+     "year": 2028,
+     "round": 1,
+     "original_owner": "RAF",
+     "current_owner": "SAM"
+    },
+    {
+     "year": 2028,
+     "round": 1,
+     "original_owner": "SAM",
+     "current_owner": "SAM"
+    },
+    {
+     "year": 2028,
+     "round": 2,
+     "original_owner": "SAM",
+     "current_owner": "SAM"
+    },
+    {
+     "year": 2028,
+     "round": 3,
+     "original_owner": "SAM",
+     "current_owner": "SAM"
+    }
+   ]
+  },
+  "Alex": {
+   "team": "Edmonton",
+   "team_abbr": "EDM",
+   "masse_m": 130.7,
+   "credits_2027": 334,
+   "change_ups_used": 0,
+   "change_ups_total": 4,
+   "roster": {
+    "on_ice": [
+     {
+      "player": "Darren Raddysh",
+      "nhl_id": 8478178,
+      "pos": "D",
+      "salary_m": 8.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jackson LaCombe",
+      "nhl_id": 8481605,
+      "pos": "D",
+      "salary_m": 9.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Seth Jones",
+      "nhl_id": 8477495,
+      "pos": "D",
+      "salary_m": 9.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Alexis Lafrenière",
+      "nhl_id": 8482109,
+      "pos": "F",
+      "salary_m": 7.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Andrei Svechnikov",
+      "nhl_id": 8480830,
+      "pos": "F",
+      "salary_m": 7.8,
+      "status": "on_ice"
+     },
+     {
+      "player": "Beckett Sennecke",
+      "nhl_id": 8484762,
+      "pos": "F",
+      "salary_m": 1.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Cutter Gauthier",
+      "nhl_id": 8483445,
+      "pos": "F",
+      "salary_m": 13.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Dylan Holloway",
+      "nhl_id": 8482077,
+      "pos": "F",
+      "salary_m": 7.8,
+      "status": "on_ice"
+     },
+     {
+      "player": "Gavin McKenna",
+      "nhl_id": 8486067,
+      "pos": "F",
+      "salary_m": 1.1,
+      "status": "on_ice"
+     },
+     {
+      "player": "J.T. Miller",
+      "nhl_id": 8476468,
+      "pos": "F",
+      "salary_m": 8.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "JJ Peterka",
+      "nhl_id": 8482175,
+      "pos": "F",
+      "salary_m": 7.7,
+      "status": "on_ice"
+     },
+     {
+      "player": "Matthew Knies",
+      "nhl_id": 8482720,
+      "pos": "F",
+      "salary_m": 7.8,
+      "status": "on_ice"
+     },
+     {
+      "player": "Robert Thomas",
+      "nhl_id": 8480023,
+      "pos": "F",
+      "salary_m": 8.1,
+      "status": "on_ice"
+     },
+     {
+      "player": "Karel Vejmelka",
+      "nhl_id": 8478872,
+      "pos": "G",
+      "salary_m": 4.8,
+      "status": "on_ice"
+     }
+    ],
+    "bench": [
+     {
+      "player": "Alexander Nikishin",
+      "nhl_id": 8482100,
+      "pos": "D",
+      "salary_m": null,
+      "status": "bench"
+     },
+     {
+      "player": "Vince Dunn",
+      "nhl_id": 8478407,
+      "pos": "D",
+      "salary_m": 7.4,
+      "status": "bench"
+     },
+     {
+      "player": "Joel Eriksson Ek",
+      "nhl_id": 8478493,
+      "pos": "F",
+      "salary_m": 5.3,
+      "status": "bench"
+     },
+     {
+      "player": "Mavrik Bourque",
+      "nhl_id": 8482145,
+      "pos": "F",
+      "salary_m": 5.5,
+      "status": "bench"
+     },
+     {
+      "player": "Tyler Bertuzzi",
+      "nhl_id": 8477479,
+      "pos": "F",
+      "salary_m": 5.5,
+      "status": "bench"
+     },
+     {
+      "player": "Mackenzie Blackwood",
+      "nhl_id": 8478406,
+      "pos": "G",
+      "salary_m": 5.3,
+      "status": "bench"
+     }
+    ],
+    "ltir": [
+     {
+      "player": "William Eklund",
+      "nhl_id": 8482667,
+      "salary_m": 5.6,
+      "status": "LTIR"
+     },
+     {
+      "player": "Seth Jarvis",
+      "nhl_id": 8482093,
+      "salary_m": 7.4,
+      "status": "LTIR"
+     }
+    ]
+   },
+   "picks": [
+    {
+     "year": 2027,
+     "round": 1,
+     "original_owner": "ALEX",
+     "current_owner": "ALEX"
+    },
+    {
+     "year": 2027,
+     "round": 2,
+     "original_owner": "ALEX",
+     "current_owner": "ALEX"
+    },
+    {
+     "year": 2027,
+     "round": 3,
+     "original_owner": "ALEX",
+     "current_owner": "ALEX"
+    },
+    {
+     "year": 2028,
+     "round": 1,
+     "original_owner": "ALEX",
+     "current_owner": "ALEX"
+    },
+    {
+     "year": 2028,
+     "round": 2,
+     "original_owner": "ALEX",
+     "current_owner": "ALEX"
+    },
+    {
+     "year": 2028,
+     "round": 3,
+     "original_owner": "ALEX",
+     "current_owner": "ALEX"
+    },
+    {
+     "year": 2028,
+     "round": 1,
+     "original_owner": "MAX",
+     "current_owner": "ALEX"
+    }
+   ]
+  },
+  "Raf": {
+   "team": "Carolina",
+   "team_abbr": "CAR",
+   "masse_m": 141.7,
+   "credits_2027": 233,
+   "change_ups_used": 1,
+   "change_ups_total": 3,
+   "roster": {
+    "on_ice": [
+     {
+      "player": "Bowen Byram",
+      "nhl_id": 8481524,
+      "pos": "D",
+      "salary_m": 6.3,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jake Sanderson",
+      "nhl_id": 8482105,
+      "pos": "D",
+      "salary_m": 8.1,
+      "status": "on_ice"
+     },
+     {
+      "player": "Thomas Harley",
+      "nhl_id": 8481581,
+      "pos": "D",
+      "salary_m": 10.6,
+      "status": "on_ice"
+     },
+     {
+      "player": "Adam Fantilli",
+      "nhl_id": 8484166,
+      "pos": "F",
+      "salary_m": 13.8,
+      "status": "on_ice"
+     },
+     {
+      "player": "Alex Debrincat",
+      "nhl_id": 8479337,
+      "pos": "F",
+      "salary_m": 7.9,
+      "status": "on_ice"
+     },
+     {
+      "player": "Brady Tkachuk",
+      "nhl_id": 8480801,
+      "pos": "F",
+      "salary_m": 8.2,
+      "status": "on_ice"
+     },
+     {
+      "player": "Brayden Point",
+      "nhl_id": 8478010,
+      "pos": "F",
+      "salary_m": 9.5,
+      "status": "on_ice"
+     },
+     {
+      "player": "Drake Batherson",
+      "nhl_id": 8480208,
+      "pos": "F",
+      "salary_m": 5.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Dylan Cozens",
+      "nhl_id": 8481528,
+      "pos": "F",
+      "salary_m": 7.1,
+      "status": "on_ice"
+     },
+     {
+      "player": "Jonathan Lekkerimaki",
+      "nhl_id": 8483476,
+      "pos": "F",
+      "salary_m": 1.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Logan Cooley",
+      "nhl_id": 8483431,
+      "pos": "F",
+      "salary_m": 10.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Macklin Celebrini",
+      "nhl_id": 8484801,
+      "pos": "F",
+      "salary_m": 1.0,
+      "status": "on_ice"
+     },
+     {
+      "player": "Quinton Byfield",
+      "nhl_id": 8482124,
+      "pos": "F",
+      "salary_m": 6.3,
+      "status": "on_ice"
+     },
+     {
+      "player": "Ilya Sorokin",
+      "nhl_id": 8478009,
+      "pos": "G",
+      "salary_m": 8.3,
+      "status": "on_ice"
+     }
+    ],
+    "bench": [
+     {
+      "player": "Simon Nemec",
+      "nhl_id": 8483495,
+      "pos": "D",
+      "salary_m": 7.3,
+      "status": "bench"
+     },
+     {
+      "player": "Dmitri Voronkov",
+      "nhl_id": 8481716,
+      "pos": "F",
+      "salary_m": 4.2,
+      "status": "bench"
+     },
+     {
+      "player": "Mathew Barzal",
+      "nhl_id": 8478445,
+      "pos": "F",
+      "salary_m": 9.2,
+      "status": "bench"
+     },
+     {
+      "player": "Pavel Dorofeyev",
+      "nhl_id": 8481604,
+      "pos": "F",
+      "salary_m": 11.0,
+      "status": "bench"
+     },
+     {
+      "player": "Zach Hyman",
+      "nhl_id": 8475786,
+      "pos": "F",
+      "salary_m": 5.5,
+      "status": "bench"
+     },
+     {
+      "player": "Brandon Bussi",
+      "nhl_id": 8483548,
+      "pos": "G",
+      "salary_m": 1.9,
+      "status": "bench"
+     }
+    ],
+    "ltir": [
+     {
+      "player": "Troy Terry",
+      "nhl_id": 8478873,
+      "salary_m": 7.0,
+      "status": "LTIR"
+     }
+    ]
+   },
+   "picks": [
+    {
+     "year": 2027,
+     "round": 2,
+     "original_owner": "MAX",
+     "current_owner": "RAF"
+    },
+    {
+     "year": 2027,
+     "round": 1,
+     "original_owner": "MAX",
+     "current_owner": "RAF"
+    },
+    {
+     "year": 2027,
+     "round": 3,
+     "original_owner": "RAF",
+     "current_owner": "RAF"
+    },
+    {
+     "year": 2027,
+     "round": 2,
+     "original_owner": "JÉ",
+     "current_owner": "RAF"
+    },
+    {
+     "year": 2028,
+     "round": 2,
+     "original_owner": "RAF",
+     "current_owner": "RAF"
+    },
+    {
+     "year": 2028,
+     "round": 2,
+     "original_owner": "JÉ",
+     "current_owner": "RAF"
+    },
+    {
+     "year": 2028,
+     "round": 3,
+     "original_owner": "RAF",
+     "current_owner": "RAF"
+    }
+   ]
+  }
+ },
+ "all_picks": [
+  {
+   "year": 2027,
+   "round": 1,
+   "original_owner": "MARCO",
+   "current_owner": "DAN"
+  },
+  {
+   "year": 2027,
+   "round": 1,
+   "original_owner": "JÉ",
+   "current_owner": "JÉ"
+  },
+  {
+   "year": 2027,
+   "round": 1,
+   "original_owner": "DAN",
+   "current_owner": "SAM"
+  },
+  {
+   "year": 2027,
+   "round": 1,
+   "original_owner": "ALEX",
+   "current_owner": "ALEX"
+  },
+  {
+   "year": 2027,
+   "round": 2,
+   "original_owner": "MAX",
+   "current_owner": "RAF"
+  },
+  {
+   "year": 2027,
+   "round": 2,
+   "original_owner": "DAN",
+   "current_owner": "MARCO"
+  },
+  {
+   "year": 2027,
+   "round": 1,
+   "original_owner": "RAF",
+   "current_owner": "SAM"
+  },
+  {
+   "year": 2027,
+   "round": 2,
+   "original_owner": "ALEX",
+   "current_owner": "ALEX"
+  },
+  {
+   "year": 2027,
+   "round": 1,
+   "original_owner": "MAX",
+   "current_owner": "RAF"
+  },
+  {
+   "year": 2027,
+   "round": 3,
+   "original_owner": "DAN",
+   "current_owner": "DAN"
+  },
+  {
+   "year": 2027,
+   "round": 3,
+   "original_owner": "GAB",
+   "current_owner": "GAB"
+  },
+  {
+   "year": 2027,
+   "round": 1,
+   "original_owner": "GAB",
+   "current_owner": "JÉ"
+  },
+  {
+   "year": 2027,
+   "round": 2,
+   "original_owner": "MARCO",
+   "current_owner": "MARCO"
+  },
+  {
+   "year": 2027,
+   "round": 3,
+   "original_owner": "JÉ",
+   "current_owner": "MAX"
+  },
+  {
+   "year": 2027,
+   "round": 1,
+   "original_owner": "SAM",
+   "current_owner": "SAM"
+  },
+  {
+   "year": 2027,
+   "round": 3,
+   "original_owner": "ALEX",
+   "current_owner": "ALEX"
+  },
+  {
+   "year": 2027,
+   "round": 3,
+   "original_owner": "RAF",
+   "current_owner": "RAF"
+  },
+  {
+   "year": 2027,
+   "round": 3,
+   "original_owner": "SAM",
+   "current_owner": "GAB"
+  },
+  {
+   "year": 2027,
+   "round": 3,
+   "original_owner": "MAX",
+   "current_owner": "JÉ"
+  },
+  {
+   "year": 2027,
+   "round": 3,
+   "original_owner": "MARCO",
+   "current_owner": "MAX"
+  },
+  {
+   "year": 2027,
+   "round": 2,
+   "original_owner": "RAF",
+   "current_owner": "SAM"
+  },
+  {
+   "year": 2027,
+   "round": 2,
+   "original_owner": "JÉ",
+   "current_owner": "RAF"
+  },
+  {
+   "year": 2027,
+   "round": 4,
+   "original_owner": "JÉ",
+   "current_owner": "JÉ"
+  },
+  {
+   "year": 2027,
+   "round": 2,
+   "original_owner": "GAB",
+   "current_owner": "SAM"
+  },
+  {
+   "year": 2027,
+   "round": 2,
+   "original_owner": "SAM",
+   "current_owner": "SAM"
+  },
+  {
+   "year": 2028,
+   "round": 1,
+   "original_owner": "DAN",
+   "current_owner": "DAN"
+  },
+  {
+   "year": 2028,
+   "round": 1,
+   "original_owner": "GAB",
+   "current_owner": "GAB"
+  },
+  {
+   "year": 2028,
+   "round": 1,
+   "original_owner": "JÉ",
+   "current_owner": "JÉ"
+  },
+  {
+   "year": 2028,
+   "round": 1,
+   "original_owner": "MARCO",
+   "current_owner": "MARCO"
+  },
+  {
+   "year": 2028,
+   "round": 1,
+   "original_owner": "RAF",
+   "current_owner": "SAM"
+  },
+  {
+   "year": 2028,
+   "round": 1,
+   "original_owner": "ALEX",
+   "current_owner": "ALEX"
+  },
+  {
+   "year": 2028,
+   "round": 2,
+   "original_owner": "RAF",
+   "current_owner": "RAF"
+  },
+  {
+   "year": 2028,
+   "round": 2,
+   "original_owner": "DAN",
+   "current_owner": "DAN"
+  },
+  {
+   "year": 2028,
+   "round": 2,
+   "original_owner": "GAB",
+   "current_owner": "GAB"
+  },
+  {
+   "year": 2028,
+   "round": 1,
+   "original_owner": "SAM",
+   "current_owner": "SAM"
+  },
+  {
+   "year": 2028,
+   "round": 2,
+   "original_owner": "ALEX",
+   "current_owner": "ALEX"
+  },
+  {
+   "year": 2028,
+   "round": 2,
+   "original_owner": "JÉ",
+   "current_owner": "RAF"
+  },
+  {
+   "year": 2028,
+   "round": 3,
+   "original_owner": "DAN",
+   "current_owner": "DAN"
+  },
+  {
+   "year": 2028,
+   "round": 3,
+   "original_owner": "GAB",
+   "current_owner": "GAB"
+  },
+  {
+   "year": 2028,
+   "round": 3,
+   "original_owner": "JÉ",
+   "current_owner": "JÉ"
+  },
+  {
+   "year": 2028,
+   "round": 2,
+   "original_owner": "MARCO",
+   "current_owner": "MARCO"
+  },
+  {
+   "year": 2028,
+   "round": 2,
+   "original_owner": "MAX",
+   "current_owner": "MAX"
+  },
+  {
+   "year": 2028,
+   "round": 2,
+   "original_owner": "SAM",
+   "current_owner": "SAM"
+  },
+  {
+   "year": 2028,
+   "round": 3,
+   "original_owner": "ALEX",
+   "current_owner": "ALEX"
+  },
+  {
+   "year": 2028,
+   "round": 3,
+   "original_owner": "RAF",
+   "current_owner": "RAF"
+  },
+  {
+   "year": 2028,
+   "round": 3,
+   "original_owner": "MARCO",
+   "current_owner": "MARCO"
+  },
+  {
+   "year": 2028,
+   "round": 3,
+   "original_owner": "MAX",
+   "current_owner": "MAX"
+  },
+  {
+   "year": 2028,
+   "round": 3,
+   "original_owner": "SAM",
+   "current_owner": "SAM"
+  },
+  {
+   "year": 2028,
+   "round": 1,
+   "original_owner": "MAX",
+   "current_owner": "ALEX"
+  }
+ ]
+}

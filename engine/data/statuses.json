@@ -1,0 +1,2046 @@
+{
+ "note": "Statuts datés figés le 29 déc 2026 depuis les snapshots Board et overrides documentés. Dernier intervalle ouvert (to=null) = statut courant. Un nouveau mouvement se fait en fermant l'intervalle courant (to = veille) et en ajoutant le nouvel intervalle daté.",
+ "as_of": "2026-12-29",
+ "intervals": [
+  {
+   "player": "Adam Fantilli",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Adam Fox",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Adrian Kempe",
+   "from": "2026-09-29",
+   "to": "2026-10-24",
+   "gm": "MAX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Adrian Kempe",
+   "from": "2026-10-25",
+   "to": "2026-12-19",
+   "gm": "MAX",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Adrian Kempe",
+   "from": "2026-12-20",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Aleksander Barkov",
+   "from": "2026-09-29",
+   "to": "2026-10-03",
+   "gm": "DAN",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Aleksander Barkov",
+   "from": "2026-10-04",
+   "to": "2026-11-24",
+   "gm": "DAN",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Aleksander Barkov",
+   "from": "2026-11-25",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Alex Debrincat",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Alexander Nikishin",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Alexis Lafrenière",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Aliaksei Protas",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Andrei Svechnikov",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Andrei Vasilevskiy",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Artemi Panarin",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Auston Matthews",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Axel Sandin-Pellika",
+   "from": "2026-09-29",
+   "to": "2026-10-18",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Axel Sandin-Pellikka",
+   "from": "2026-09-29",
+   "to": "2026-10-18",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Axel Sandin-Pellikka",
+   "from": "2026-10-19",
+   "to": null,
+   "gm": "MARCO",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Beckett Sennecke",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Bo Horvat",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Bowen Byram",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Brady Tkachuk",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Brandon Bussi",
+   "from": "2026-09-29",
+   "to": "2026-10-28",
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Brandon Bussi",
+   "from": "2026-10-29",
+   "to": null,
+   "gm": "RAF",
+   "inn": false,
+   "pos": "G"
+  },
+  {
+   "player": "Brandon Hagel",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Brandon Montour",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "GAB",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Brandt Clarke",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Brayden Point",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Brock Faber",
+   "from": "2026-09-29",
+   "to": "2026-12-01",
+   "gm": "MARCO",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Cale Makar",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Carolina",
+   "from": "2026-09-29",
+   "to": "2026-11-08",
+   "gm": "RAF",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Carolina",
+   "from": "2026-11-11",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Carter Hart",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": false,
+   "pos": "G"
+  },
+  {
+   "player": "Charlie McAvoy",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Clayton Keller",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Cole Caufield",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Cole Hutson",
+   "from": "2026-12-01",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Colorado",
+   "from": "2026-09-29",
+   "to": "2026-11-08",
+   "gm": "DAN",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Colorado",
+   "from": "2026-11-11",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Connor Bedard",
+   "from": "2026-09-29",
+   "to": "2026-10-12",
+   "gm": "JÉ",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Connor Bedard",
+   "from": "2026-10-13",
+   "to": "2026-11-20",
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Connor Bedard",
+   "from": "2026-11-21",
+   "to": null,
+   "gm": "JÉ",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Connor Hellebuyck",
+   "from": "2026-09-29",
+   "to": "2026-10-28",
+   "gm": "RAF",
+   "inn": false,
+   "pos": "G"
+  },
+  {
+   "player": "Connor Hellebuyck",
+   "from": "2026-10-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Connor McDavid",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Cutter Gauthier",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Dallas",
+   "from": "2026-09-29",
+   "to": "2026-11-08",
+   "gm": "SAM",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Dallas",
+   "from": "2026-11-11",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Darren Raddysh",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "David Pastrnak",
+   "from": "2026-09-29",
+   "to": "2026-10-20",
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "David Pastrnak",
+   "from": "2026-10-21",
+   "to": "2026-10-23",
+   "gm": "MAX",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "David Pastrnak",
+   "from": "2026-10-24",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Dmitri Voronkov",
+   "from": "2026-09-29",
+   "to": "2026-11-17",
+   "gm": "GAB",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Dmitri Voronkov",
+   "from": "2026-11-18",
+   "to": "2026-11-20",
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Dmitri Voronkov",
+   "from": "2026-11-21",
+   "to": "2026-11-21",
+   "gm": "RAF",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Dmitri Voronkov",
+   "from": "2026-11-22",
+   "to": "2026-11-24",
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Dmitri Voronkov",
+   "from": "2026-11-25",
+   "to": null,
+   "gm": "RAF",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Drake Batherson",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Dylan Cozens",
+   "from": "2026-09-29",
+   "to": "2026-11-18",
+   "gm": "MARCO",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Dylan Cozens",
+   "from": "2026-11-19",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Dylan Guenther",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Dylan Holloway",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Dylan Larkin",
+   "from": "2026-09-29",
+   "to": "2026-10-29",
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Dylan Larkin",
+   "from": "2026-10-30",
+   "to": "2026-11-11",
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Dylan Larkin",
+   "from": "2026-11-12",
+   "to": null,
+   "gm": "JÉ",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Dylan Strome",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Easton Cowan",
+   "from": "2026-11-12",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Edmonton",
+   "from": "2026-09-29",
+   "to": "2026-11-08",
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Edmonton",
+   "from": "2026-11-11",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Egor Chinakhov",
+   "from": "2026-09-29",
+   "to": "2026-11-18",
+   "gm": "RAF",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Egor Chinakhov",
+   "from": "2026-11-19",
+   "to": null,
+   "gm": "GAB",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Elias Pettersson",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Erik Karlsson",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Evan Bouchard",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Filip Forsberg",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Frank Nazar",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Gabriel Vilardi",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Gavin McKenna",
+   "from": "2026-09-29",
+   "to": "2026-10-09",
+   "gm": "ALEX",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Gavin McKenna",
+   "from": "2026-10-10",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Igor Shesterkin",
+   "from": "2026-09-29",
+   "to": "2026-10-12",
+   "gm": "DAN",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Igor Shesterkin",
+   "from": "2026-10-13",
+   "to": null,
+   "gm": "DAN",
+   "inn": false,
+   "pos": "G"
+  },
+  {
+   "player": "Ilya Protas",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Ilya Sorokin",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Ivan Demidov",
+   "from": "2026-09-29",
+   "to": "2026-12-10",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Ivan Demidov",
+   "from": "2026-12-11",
+   "to": null,
+   "gm": "MARCO",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Ivar Stenberg",
+   "from": "2026-09-29",
+   "to": "2026-11-04",
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Ivar Stenberg",
+   "from": "2026-11-05",
+   "to": "2026-12-20",
+   "gm": "GAB",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Ivar Stenberg",
+   "from": "2026-12-21",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Jack Eichel",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Jack Hughes",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Jack Quinn",
+   "from": "2026-09-29",
+   "to": "2026-10-22",
+   "gm": "SAM",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Jack Quinn",
+   "from": "2026-10-23",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Jackson Blake",
+   "from": "2026-09-29",
+   "to": "2026-11-02",
+   "gm": "MARCO",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Jackson Blake",
+   "from": "2026-11-03",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Jackson LaCombe",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Jacob Fowler",
+   "from": "2026-09-29",
+   "to": "2026-10-12",
+   "gm": "DAN",
+   "inn": false,
+   "pos": "G"
+  },
+  {
+   "player": "Jacob Fowler",
+   "from": "2026-10-13",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Jake Guentzel",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Jake Oettinger",
+   "from": "2026-09-29",
+   "to": "2026-10-28",
+   "gm": "GAB",
+   "inn": false,
+   "pos": "G"
+  },
+  {
+   "player": "Jake Oettinger",
+   "from": "2026-10-29",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Jake Sanderson",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Jakob Chychrun",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Jakub Dobes",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": false,
+   "pos": "G"
+  },
+  {
+   "player": "James Hagens",
+   "from": "2026-09-29",
+   "to": "2026-09-29",
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "James Hagens",
+   "from": "2026-09-30",
+   "to": null,
+   "gm": "GAB",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Jason Robertson",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Jeremy Swayman",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Jesper Bratt",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Jesper Wallstedt",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Jet Greaves",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": false,
+   "pos": "G"
+  },
+  {
+   "player": "Jimmy Snuggerud",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "JJ Peterka",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Joel Eriksson Ek",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "John Carlson",
+   "from": "2026-09-29",
+   "to": "2026-10-14",
+   "gm": "MAX",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "John Carlson",
+   "from": "2026-10-15",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "John Tavares",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Jonathan Lekkerimaki",
+   "from": "2026-09-29",
+   "to": "2026-11-02",
+   "gm": "RAF",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Jonathan Lekkerimaki",
+   "from": "2026-11-03",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Jordan Kyrou",
+   "from": "2026-09-29",
+   "to": "2026-10-28",
+   "gm": "SAM",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Jordan Kyrou",
+   "from": "2026-10-29",
+   "to": "2026-11-27",
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Jordan Kyrou",
+   "from": "2026-11-28",
+   "to": null,
+   "gm": "SAM",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Josh Doan",
+   "from": "2026-09-29",
+   "to": "2026-11-24",
+   "gm": "DAN",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Josh Doan",
+   "from": "2026-11-25",
+   "to": null,
+   "gm": "DAN",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Josh Morrissey",
+   "from": "2026-09-29",
+   "to": "2026-10-14",
+   "gm": "MAX",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Josh Morrissey",
+   "from": "2026-10-15",
+   "to": null,
+   "gm": "MAX",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "J.T. Miller",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Juraj Slafkovský",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Karel Vejmelka",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Kent Johnson",
+   "from": "2026-09-29",
+   "to": "2026-10-28",
+   "gm": "SAM",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Kent Johnson",
+   "from": "2026-10-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Kirill Kaprizov",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Kirill Marchenko",
+   "from": "2026-09-29",
+   "to": "2026-10-29",
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Kirill Marchenko",
+   "from": "2026-10-30",
+   "to": null,
+   "gm": "SAM",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Kyle Connor",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Lane Hutson",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Leo Carlsson",
+   "from": "2026-09-29",
+   "to": "2026-11-17",
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Leo Carlsson",
+   "from": "2026-11-18",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Leon Draisaitl",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Logan Cooley",
+   "from": "2026-09-29",
+   "to": "2026-10-19",
+   "gm": "MAX",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Logan Cooley",
+   "from": "2026-10-20",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Logan Stankoven",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Logan Thompson",
+   "from": "2026-09-29",
+   "to": "2026-10-25",
+   "gm": "GAB",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Logan Thompson",
+   "from": "2026-10-26",
+   "to": null,
+   "gm": "GAB",
+   "inn": false,
+   "pos": "G"
+  },
+  {
+   "player": "Lucas Raymond",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Luke Evangelista",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Luke Hughes",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Mackenzie Blackwood",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": false,
+   "pos": "G"
+  },
+  {
+   "player": "Macklin Celebrini",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Marco Rossi",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MARCO",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Mark Scheifele",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Mark Stone",
+   "from": "2026-09-29",
+   "to": "2026-11-17",
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Mark Stone",
+   "from": "2026-11-18",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Martin Necas",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Mason McTavish",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Mathew Barzal",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "RAF",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Matt Boldy",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Matthew Knies",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Matthew Schaefer",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Matthew Tkachuk",
+   "from": "2026-09-29",
+   "to": "2026-10-29",
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Matthew Tkachuk",
+   "from": "2026-10-30",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Matty Beniers",
+   "from": "2026-09-29",
+   "to": "2026-10-03",
+   "gm": "DAN",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Matty Beniers",
+   "from": "2026-10-04",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Mavrik Bourque",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Max Shabanov",
+   "from": "2026-09-29",
+   "to": "2026-10-20",
+   "gm": "JÉ",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Maxim Shabanov",
+   "from": "2026-10-20",
+   "to": null,
+   "gm": "JÉ",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Mika Zibanejad",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Mikael Granlund",
+   "from": "2026-09-29",
+   "to": "2026-10-18",
+   "gm": "GAB",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Mikhail Sergachev",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Mikko Rantanen",
+   "from": "2026-09-29",
+   "to": "2026-12-19",
+   "gm": "MAX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Mikko Rantanen",
+   "from": "2026-12-20",
+   "to": null,
+   "gm": "MAX",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Minnesota",
+   "from": "2026-09-29",
+   "to": "2026-10-19",
+   "gm": "MAX",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Minnesota",
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "gm": "MAX",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Minnesota",
+   "from": "2026-10-27",
+   "to": "2026-10-28",
+   "gm": "MAX",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Minnesota",
+   "from": "2026-11-01",
+   "to": "2026-11-01",
+   "gm": "MAX",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Minnesota",
+   "from": "2026-11-08",
+   "to": "2026-11-08",
+   "gm": "MAX",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Minnesota",
+   "from": "2026-11-11",
+   "to": "2026-11-11",
+   "gm": "MAX",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Miro Heiskanen",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Mitch Marner",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Montréal",
+   "from": "2026-09-29",
+   "to": "2026-11-08",
+   "gm": "GAB",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Montréal",
+   "from": "2026-11-11",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Morgan Geekie",
+   "from": "2026-09-29",
+   "to": "2026-12-10",
+   "gm": "MARCO",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Morgan Geekie",
+   "from": "2026-12-11",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Moritz Seider",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Nathan Mackinnon",
+   "from": "2026-09-29",
+   "to": "2026-11-18",
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Nick Schmaltz",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Nick Suzuki",
+   "from": "2026-09-29",
+   "to": "2026-10-20",
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Nick Suzuki",
+   "from": "2026-10-21",
+   "to": "2026-11-27",
+   "gm": "SAM",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Nick Suzuki",
+   "from": "2026-11-28",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Nico Hischier",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Nikita Kucherov",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Nikolaj Ehlers",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Noah Dobson",
+   "from": "2026-09-29",
+   "to": "2026-10-18",
+   "gm": "DAN",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Noah Dobson",
+   "from": "2026-10-19",
+   "to": "2026-11-30",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Noah Dobson",
+   "from": "2026-12-01",
+   "to": "2026-12-10",
+   "gm": "RAF",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Noah Dobson",
+   "from": "2026-12-11",
+   "to": null,
+   "gm": "MARCO",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Olen Zellweger",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Patrick Kane",
+   "from": "2026-09-29",
+   "to": "2026-11-02",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Patrick Kane",
+   "from": "2026-11-03",
+   "to": null,
+   "gm": "MARCO",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Pavel Dorofeyev",
+   "from": "2026-09-29",
+   "to": "2026-12-10",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Pavel Dorofeyev",
+   "from": "2026-12-11",
+   "to": null,
+   "gm": "RAF",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Quinn Hughes",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Quinton Byfield",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Rasmus Dahlin",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Robert Thomas",
+   "from": "2026-09-29",
+   "to": "2026-11-17",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Robert Thomas",
+   "from": "2026-11-18",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Roman Josi",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Roman Kantserov",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Roope Hintz",
+   "from": "2026-09-29",
+   "to": "2026-11-20",
+   "gm": "JÉ",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Roope Hintz",
+   "from": "2026-11-21",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Ryan Nugent-Hopkins",
+   "from": "2026-09-29",
+   "to": "2026-11-04",
+   "gm": "GAB",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Ryan Nugent-Hopkins",
+   "from": "2026-11-05",
+   "to": "2026-12-20",
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Ryan Nugent-Hopkins",
+   "from": "2026-12-21",
+   "to": null,
+   "gm": "GAB",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Sam Reinhart",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "San Jose",
+   "from": "2026-10-27",
+   "to": "2026-10-28",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "San Jose",
+   "from": "2026-11-01",
+   "to": "2026-11-01",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "San Jose",
+   "from": "2026-11-08",
+   "to": "2026-11-08",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "San Jose",
+   "from": "2026-11-11",
+   "to": "2026-11-11",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Sebastian Aho",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Seth Jones",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Shayne Gostisbehere",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Shea Theodore",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Sidney Crosby",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Simon Nemec",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "RAF",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Steven Stamkos",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "DAN",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Tage Thompson",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Tampa Bay",
+   "from": "2026-09-29",
+   "to": "2026-10-19",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Tampa Bay",
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Thomas Harley",
+   "from": "2026-09-29",
+   "to": "2026-10-19",
+   "gm": "ALEX",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Thomas Harley",
+   "from": "2026-10-20",
+   "to": null,
+   "gm": "RAF",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Tim Stützle",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Tom Wilson",
+   "from": "2026-09-29",
+   "to": "2026-11-11",
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Tom Wilson",
+   "from": "2026-11-12",
+   "to": "2026-11-12",
+   "gm": "JÉ",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Travis Konecny",
+   "from": "2026-09-29",
+   "to": "2026-10-29",
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Travis Konecny",
+   "from": "2026-10-30",
+   "to": null,
+   "gm": "SAM",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Trevor Zegras",
+   "from": "2026-09-29",
+   "to": "2026-10-12",
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Trevor Zegras",
+   "from": "2026-10-13",
+   "to": "2026-11-11",
+   "gm": "JÉ",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Trevor Zegras",
+   "from": "2026-11-12",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Troy Terry",
+   "from": "2026-09-29",
+   "to": "2026-10-18",
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Tyler Bertuzzi",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "ALEX",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Vegas",
+   "from": "2026-09-29",
+   "to": "2026-11-08",
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Vegas",
+   "from": "2026-11-11",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "G"
+  },
+  {
+   "player": "Victor Hedman",
+   "from": "2026-09-29",
+   "to": "2026-12-01",
+   "gm": "RAF",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Vince Dunn",
+   "from": "2026-09-29",
+   "to": "2026-10-19",
+   "gm": "RAF",
+   "inn": true,
+   "pos": "D"
+  },
+  {
+   "player": "Vince Dunn",
+   "from": "2026-10-20",
+   "to": null,
+   "gm": "ALEX",
+   "inn": false,
+   "pos": "D"
+  },
+  {
+   "player": "Will Smith",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "William Eklund",
+   "from": "2026-09-29",
+   "to": "2026-10-09",
+   "gm": "ALEX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "William Eklund",
+   "from": "2026-10-10",
+   "to": "2026-10-19",
+   "gm": "ALEX",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "William Nylander",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "JÉ",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Wyatt Johnston",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MAX",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Yaroslav Askarov",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "MARCO",
+   "inn": false,
+   "pos": "G"
+  },
+  {
+   "player": "Zach Benson",
+   "from": "2026-12-11",
+   "to": null,
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Zach Hyman",
+   "from": "2026-09-29",
+   "to": "2026-11-02",
+   "gm": "RAF",
+   "inn": true,
+   "pos": "F"
+  },
+  {
+   "player": "Zach Hyman",
+   "from": "2026-11-03",
+   "to": null,
+   "gm": "RAF",
+   "inn": false,
+   "pos": "F"
+  },
+  {
+   "player": "Zach Werenski",
+   "from": "2026-09-29",
+   "to": null,
+   "gm": "SAM",
+   "inn": true,
+   "pos": "D"
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "note": "Statuts datés qui priment sur les snapshots. Période avant le premier snapshot Board (20 oct 2026), cas limites vérifiés à l'audit du 12 déc 2026, et ajustements de concordance historique PoolExpert du 29 déc 2026 (voir data/adjustments.json). À partir de 2027, un changement prend effet à la date inscrite au journal et l'app fait foi.",
+ "overrides": [
+  {
+   "from": "2026-09-29",
+   "gm": "DAN",
+   "inn": false,
+   "player": "Noah Dobson",
+   "pos": "D",
+   "reason": "banc chez Dan avant l'echange du 19 oct vers Marco (audit 12 dec)",
+   "to": "2026-10-18"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "ALEX",
+   "inn": true,
+   "player": "William Eklund",
+   "pos": "F",
+   "reason": "sur le jeu puis banc le 10 oct (audit 12 dec)",
+   "to": "2026-10-09"
+  },
+  {
+   "from": "2026-10-10",
+   "gm": "ALEX",
+   "inn": false,
+   "player": "William Eklund",
+   "pos": "F",
+   "reason": "banc a partir du 10 oct (audit 12 dec)",
+   "to": "2026-10-19"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "MAX",
+   "inn": true,
+   "player": "Josh Morrissey",
+   "pos": "D",
+   "reason": "sur le jeu jusqu'au changement du 15 oct, Carlson entre (journal 26-27)",
+   "to": "2026-10-14"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "MAX",
+   "inn": false,
+   "player": "John Carlson",
+   "pos": "D",
+   "reason": "banc jusqu'au changement du 15 oct (journal 26-27)",
+   "to": "2026-10-14"
+  },
+  {
+   "from": "2026-10-15",
+   "gm": "MAX",
+   "inn": true,
+   "player": "John Carlson",
+   "pos": "D",
+   "reason": "changement du 15 oct (journal 26-27)",
+   "to": "2026-10-19"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "DAN",
+   "inn": true,
+   "player": "Igor Shesterkin",
+   "pos": "G",
+   "reason": "gardien sur le jeu jusqu'au changement du 13 oct, Fowler entre (journal 26-27)",
+   "to": "2026-10-12"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "DAN",
+   "inn": false,
+   "player": "Jacob Fowler",
+   "pos": "G",
+   "reason": "banc jusqu'au changement du 13 oct (journal 26-27)",
+   "to": "2026-10-12"
+  },
+  {
+   "from": "2026-10-13",
+   "gm": "DAN",
+   "inn": true,
+   "player": "Jacob Fowler",
+   "pos": "G",
+   "reason": "changement du 13 oct (journal 26-27)",
+   "to": "2026-10-19"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "DAN",
+   "inn": true,
+   "player": "Aleksander Barkov",
+   "pos": "F",
+   "reason": "sur le jeu puis banc le 4 oct (audit 12 dec)",
+   "to": "2026-10-03"
+  },
+  {
+   "from": "2026-10-04",
+   "gm": "DAN",
+   "inn": false,
+   "player": "Aleksander Barkov",
+   "pos": "F",
+   "reason": "banc a partir du 4 oct, Beniers entre le 5 oct (journal 26-27)",
+   "to": "2026-10-19"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "DAN",
+   "inn": false,
+   "player": "Matty Beniers",
+   "pos": "F",
+   "reason": "banc jusqu'au 3 oct, sur le jeu dès le 4 oct (concordance historique PoolExpert au 29 déc 2026)",
+   "to": "2026-10-03"
+  },
+  {
+   "from": "2026-10-04",
+   "gm": "DAN",
+   "inn": true,
+   "player": "Matty Beniers",
+   "pos": "F",
+   "reason": "changement effectif le 4 oct (concordance historique PoolExpert au 29 déc 2026)",
+   "to": "2026-10-19"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "MARCO",
+   "inn": true,
+   "player": "Axel Sandin-Pellikka",
+   "pos": "D",
+   "reason": "sur le jeu jusqu'au changement du 19 oct, Dobson entre (journal 26-27)",
+   "to": "2026-10-18"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "JÉ",
+   "inn": true,
+   "player": "Trevor Zegras",
+   "pos": "F",
+   "reason": "sur le jeu puis banc, Bedard entre (audit 12 dec)",
+   "to": "2026-10-12"
+  },
+  {
+   "from": "2026-10-13",
+   "gm": "JÉ",
+   "inn": false,
+   "player": "Trevor Zegras",
+   "pos": "F",
+   "reason": "banc a partir du 13 oct (audit 12 dec)",
+   "to": "2026-10-19"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "JÉ",
+   "inn": false,
+   "player": "Connor Bedard",
+   "pos": "F",
+   "reason": "banc jusqu'au 12 oct (audit 12 dec)",
+   "to": "2026-10-12"
+  },
+  {
+   "from": "2026-10-13",
+   "gm": "JÉ",
+   "inn": true,
+   "player": "Connor Bedard",
+   "pos": "F",
+   "reason": "sur le jeu a partir du 13 oct (audit 12 dec)",
+   "to": "2026-10-19"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "ALEX",
+   "inn": false,
+   "player": "Gavin McKenna",
+   "pos": "F",
+   "reason": "banc jusqu'au 9 oct, sur le jeu dès le 10 oct (concordance historique PoolExpert au 29 déc 2026)",
+   "to": "2026-10-09"
+  },
+  {
+   "from": "2026-10-10",
+   "gm": "ALEX",
+   "inn": true,
+   "player": "Gavin McKenna",
+   "pos": "F",
+   "reason": "sur le jeu à partir du 10 oct (concordance historique PoolExpert au 29 déc 2026)",
+   "to": "2026-10-19"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "GAB",
+   "inn": true,
+   "player": "Ivar Stenberg",
+   "pos": "F",
+   "reason": "sur le jeu chez Gab jusqu'au changement du 5 nov, Nugent-Hopkins entre (journal 26-27); snapshot du 6 nov deja au banc",
+   "to": "2026-11-04"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "RAF",
+   "inn": true,
+   "player": "Vince Dunn",
+   "pos": "D",
+   "reason": "sur le jeu chez Raf avant l'echange du 20 oct vers Alex (journal 26-27)",
+   "to": "2026-10-19"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "RAF",
+   "inn": true,
+   "player": "David Pastrnak",
+   "pos": "F",
+   "reason": "sur le jeu chez Raf avant l'echange du 21 oct vers Max (journal 26-27)",
+   "to": "2026-10-20"
+  },
+  {
+   "from": "2026-10-21",
+   "gm": "MAX",
+   "inn": false,
+   "player": "David Pastrnak",
+   "pos": "F",
+   "reason": "banc chez Max jusqu'au changement du 24 oct (journal 26-27)",
+   "to": "2026-10-23"
+  },
+  {
+   "from": "2026-10-24",
+   "gm": "MAX",
+   "inn": true,
+   "player": "David Pastrnak",
+   "pos": "F",
+   "reason": "changement du 24 oct, Kempe sort (journal 26-27)",
+   "to": "2026-10-31"
+  },
+  {
+   "from": "2026-09-29",
+   "gm": "MAX",
+   "inn": true,
+   "player": "Adrian Kempe",
+   "pos": "F",
+   "reason": "sur le jeu jusqu'au changement du 24 oct (journal 26-27)",
+   "to": "2026-10-23"
+  },
+  {
+   "from": "2026-10-25",
+   "gm": "MAX",
+   "inn": false,
+   "player": "Adrian Kempe",
+   "pos": "F",
+   "reason": "banc à partir du 25 oct, compte encore le 24 oct (concordance historique PoolExpert au 29 déc 2026)",
+   "to": "2026-10-31"
+  },
+  {
+   "from": "2026-11-19",
+   "gm": "RAF",
+   "inn": true,
+   "player": "Dylan Cozens",
+   "pos": "F",
+   "reason": "arrive par echange le 19 nov et joue tout de suite (audit 12 dec)",
+   "to": "2026-11-25"
+  },
+  {
+   "player": "Thomas Harley",
+   "gm": "ALEX",
+   "inn": false,
+   "pos": "D",
+   "from": "2026-09-29",
+   "to": "2026-10-19",
+   "reason": "banc chez Alex avant l'echange du 20 oct vers Raf (journal 26-27); le snapshot du 20 oct le montre deja chez Raf sur le jeu"
+  },
+  {
+   "player": "Jack Quinn",
+   "gm": "SAM",
+   "inn": false,
+   "pos": "F",
+   "from": "2026-10-21",
+   "to": "2026-10-22",
+   "reason": "au banc les 21 et 22 oct, sur le jeu à partir du changement du 23 oct (concordance historique PoolExpert au 29 déc 2026)"
+  },
+  {
+   "player": "Jordan Kyrou",
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F",
+   "from": "2026-10-29",
+   "to": "2026-10-29",
+   "reason": "sur le jeu dès le 29 oct, changement ajusté du 30 au 29 oct (concordance historique PoolExpert au 29 déc 2026)"
+  },
+  {
+   "player": "Kent Johnson",
+   "gm": "SAM",
+   "inn": true,
+   "pos": "F",
+   "from": "2026-10-29",
+   "to": "2026-10-29",
+   "reason": "sur le jeu dès le 29 oct, changement ajusté du 30 au 29 oct (concordance historique PoolExpert au 29 déc 2026)"
+  },
+  {
+   "player": "Adrian Kempe",
+   "gm": "MAX",
+   "inn": true,
+   "pos": "F",
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "reason": "compte encore le 24 oct, jour de l'entrée de Pastrnak (concordance historique PoolExpert au 29 déc 2026)"
+  },
+  {
+   "player": "Logan Thompson",
+   "gm": "GAB",
+   "inn": false,
+   "pos": "G",
+   "from": "2026-10-26",
+   "to": "2026-10-28",
+   "reason": "au banc à partir du 26 oct, changement ajusté du 29 au 26 oct (concordance historique PoolExpert au 29 déc 2026)"
+  },
+  {
+   "player": "James Hagens",
+   "gm": "GAB",
+   "inn": true,
+   "pos": "F",
+   "from": "2026-09-29",
+   "to": "2026-09-29",
+   "reason": "sur le jeu le 29 sept seulement, 1 PJ 0 pt (concordance historique PoolExpert au 29 déc 2026)"
+  },
+  {
+   "player": "Jackson Blake",
+   "gm": "MARCO",
+   "inn": true,
+   "pos": "F",
+   "from": "2026-11-03",
+   "to": "2026-11-15",
+   "reason": "sur le jeu dès le 3 nov, changement ajusté du 16 au 3 nov (concordance historique PoolExpert au 29 déc 2026)"
+  },
+  {
+   "player": "Patrick Kane",
+   "gm": "MARCO",
+   "inn": false,
+   "pos": "F",
+   "from": "2026-11-03",
+   "to": "2026-11-15",
+   "reason": "au banc à partir du 3 nov, changement ajusté du 16 au 3 nov (concordance historique PoolExpert au 29 déc 2026)"
+  },
+  {
+   "player": "Aleksander Barkov",
+   "gm": "DAN",
+   "inn": true,
+   "pos": "F",
+   "from": "2026-11-25",
+   "to": "2026-11-25",
+   "reason": "sur le jeu dès le 25 nov, changement ajusté du 26 au 25 nov (concordance historique PoolExpert au 29 déc 2026)"
+  },
+  {
+   "player": "Josh Doan",
+   "gm": "DAN",
+   "inn": false,
+   "pos": "F",
+   "from": "2026-11-25",
+   "to": "2026-11-25",
+   "reason": "au banc dès le 25 nov, changement ajusté du 26 au 25 nov (concordance historique PoolExpert au 29 déc 2026)"
+  },
+  {
+   "player": "Tom Wilson",
+   "gm": "JÉ",
+   "inn": false,
+   "pos": "F",
+   "from": "2026-11-12",
+   "to": "2026-11-12",
+   "reason": "libéré au ballotage le 12 nov, match du jour non compté (concordance historique PoolExpert au 29 déc 2026)"
+  },
+  {
+   "player": "Dmitri Voronkov",
+   "gm": "RAF",
+   "inn": false,
+   "pos": "F",
+   "from": "2026-11-21",
+   "to": "2026-11-21",
+   "reason": "au banc le 21 nov, match non compté (concordance historique PoolExpert au 29 déc 2026)"
+  }
+ ]
+}

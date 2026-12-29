@@ -1,0 +1,109 @@
+{
+ "note": "Ajustements des dates d'effet du journal local pour reproduire l'historique PoolExpert au départ de 2027, décision de Samuel le 29 déc 2026. À partir de là, un changement prend effet à la date inscrite au journal et l'app fait foi comme classement officiel.",
+ "ajustements": [
+  {
+   "joueur": "Jack Quinn",
+   "dg": "SAM",
+   "ancienne_date": "2026-10-21 (sur le jeu au snapshot)",
+   "nouvelle_date_effet": "2026-10-23",
+   "detail": "Quinn au banc les 21 et 22 oct, sur le jeu à partir du changement du 23 oct; le match du 21 oct (1 pt) ne compte pas.",
+   "raison": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "joueur": "Jordan Kyrou",
+   "dg": "SAM",
+   "ancienne_date": "2026-10-30",
+   "nouvelle_date_effet": "2026-10-29",
+   "detail": "Kyrou sur le jeu dès le 29 oct (1 pt), Travis Konecny au banc.",
+   "raison": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "joueur": "Kent Johnson",
+   "dg": "SAM",
+   "ancienne_date": "2026-10-30",
+   "nouvelle_date_effet": "2026-10-29",
+   "detail": "Kent Johnson sur le jeu dès le 29 oct (1 pt), Kirill Marchenko au banc.",
+   "raison": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "joueur": "Adrian Kempe",
+   "dg": "MAX",
+   "ancienne_date": "2026-10-24 (sortie)",
+   "nouvelle_date_effet": "2026-10-25",
+   "detail": "Kempe compte encore le 24 oct (1 pt), jour de l'entrée de David Pastrnak; au banc à partir du 25 oct.",
+   "raison": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "joueur": "Jake Oettinger / Logan Thompson",
+   "dg": "GAB",
+   "ancienne_date": "2026-10-29",
+   "nouvelle_date_effet": "2026-10-26",
+   "detail": "Thompson au banc à partir du 26 oct, son match du 28 oct (victoire, 2 pts) ne compte pas; Oettinger sur le jeu.",
+   "raison": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "joueur": "James Hagens",
+   "dg": "GAB",
+   "ancienne_date": "banc au snapshot initial",
+   "nouvelle_date_effet": "2026-09-29",
+   "detail": "Hagens sur le jeu le 29 sept seulement (1 PJ, 0 pt), au banc ensuite.",
+   "raison": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "joueur": "Gavin McKenna",
+   "dg": "ALEX",
+   "ancienne_date": "2026-10-12",
+   "nouvelle_date_effet": "2026-10-10",
+   "detail": "McKenna sur le jeu dès le 10 oct (1 pt).",
+   "raison": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "joueur": "Jackson Blake / Patrick Kane",
+   "dg": "MARCO",
+   "ancienne_date": "2026-11-16",
+   "nouvelle_date_effet": "2026-11-03",
+   "detail": "Blake sur le jeu dès le 3 nov (matchs des 3, 5, 7, 12 et 14 nov comptés), Kane au banc à partir du 3 nov (matchs des 12 et 14 nov non comptés).",
+   "raison": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "joueur": "Équipe de Marco",
+   "dg": "MARCO",
+   "ancienne_date": "Tampa Bay jusqu'au 25 oct, San Jose ensuite",
+   "nouvelle_date_effet": "2026-09-29",
+   "detail": "San Jose toute la saison; le segment Tampa Bay des snapshots ne compte pas. Équipe Marco : 36 PJ / 33 pts au 12 déc, contre 35 PJ / 35 pts avant ajustement.",
+   "raison": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "joueur": "Matty Beniers / Aleksander Barkov",
+   "dg": "DAN",
+   "ancienne_date": "2026-10-05",
+   "nouvelle_date_effet": "2026-10-04",
+   "detail": "Beniers sur le jeu dès le 4 oct (1 pt), Barkov au banc.",
+   "raison": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "joueur": "Aleksander Barkov / Josh Doan",
+   "dg": "DAN",
+   "ancienne_date": "2026-11-26",
+   "nouvelle_date_effet": "2026-11-25",
+   "detail": "Barkov sur le jeu dès le 25 nov (1 pt), Doan au banc dès le 25 nov (son match du 25 nov ne compte pas).",
+   "raison": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "joueur": "Tom Wilson",
+   "dg": "JÉ",
+   "ancienne_date": "2026-11-12 (sur le jeu au snapshot)",
+   "nouvelle_date_effet": "2026-11-12",
+   "detail": "Wilson libéré au ballotage le 12 nov : son match du 12 nov (0 pt) ne compte pas.",
+   "raison": "concordance historique PoolExpert au 29 déc 2026"
+  },
+  {
+   "joueur": "Dmitri Voronkov",
+   "dg": "RAF",
+   "ancienne_date": "2026-11-21 (sur le jeu au snapshot)",
+   "nouvelle_date_effet": "2026-11-21",
+   "detail": "Voronkov au banc le 21 nov, son match (0 pt) ne compte pas.",
+   "raison": "concordance historique PoolExpert au 29 déc 2026"
+  }
+ ]
+}

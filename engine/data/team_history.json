@@ -1,0 +1,69 @@
+{
+ "note": "Équipe LNH de chaque DG par période. Marco : San Jose toute la saison, ajusté le 29 déc 2026 (concordance historique PoolExpert au 29 déc 2026); les snapshots Board montraient Tampa Bay du 20 au 25 oct, segment retiré. Les autres DG : équipe constante dans tous les snapshots.",
+ "segments": {
+  "ALEX": [
+   {
+    "abbr": "EDM",
+    "from": "2026-09-29",
+    "team": "Edmonton",
+    "to": null
+   }
+  ],
+  "DAN": [
+   {
+    "abbr": "COL",
+    "from": "2026-09-29",
+    "team": "Colorado",
+    "to": null
+   }
+  ],
+  "GAB": [
+   {
+    "abbr": "MTL",
+    "from": "2026-09-29",
+    "team": "Montréal",
+    "to": null
+   }
+  ],
+  "JÉ": [
+   {
+    "abbr": "VGK",
+    "from": "2026-09-29",
+    "team": "Vegas",
+    "to": null
+   }
+  ],
+  "MARCO": [
+   {
+    "abbr": "SJS",
+    "from": "2026-09-29",
+    "team": "San Jose",
+    "to": null
+   }
+  ],
+  "MAX": [
+   {
+    "abbr": "MIN",
+    "from": "2026-09-29",
+    "team": "Minnesota",
+    "to": null
+   }
+  ],
+  "RAF": [
+   {
+    "abbr": "CAR",
+    "from": "2026-09-29",
+    "team": "Carolina",
+    "to": null
+   }
+  ],
+  "SAM": [
+   {
+    "abbr": "DAL",
+    "from": "2026-09-29",
+    "team": "Dallas",
+    "to": null
+   }
+  ]
+ }
+}
