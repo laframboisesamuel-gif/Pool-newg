@@ -1,10 +1,10 @@
-// Généré par engine/generate_data.py depuis le moteur local.
+// Généré par engine/generate_data.py depuis le moteur autonome.
 // Points recalculés depuis l'API de la LNH, changements effectifs
 // à la date inscrite au journal. Ne pas éditer à la main.
 // Aucune donnée personnelle : prénoms des DG et chiffres du pool seulement.
 window.POOL_DATA = {
  "saison": "2026-27",
- "photo": "28 décembre 2026",
+ "photo": "29 décembre 2026",
  "coupure": "2026-12-28",
  "source": "Classement officiel. Calcul maison depuis l'API de la LNH, changements effectifs à la date inscrite au journal.",
  "plafond": 156.0,
