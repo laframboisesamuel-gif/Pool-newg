@@ -24,6 +24,7 @@
   <button role="tab" data-tab="classement" aria-selected="true">Classement</button>
   <button role="tab" data-tab="dgs" aria-selected="false">Les DG</button>
   <button role="tab" data-tab="actifs" aria-selected="false">Actifs</button>
+  <button role="tab" data-tab="historique" aria-selected="false">Historique</button>
 </nav>
 
 <main>
@@ -54,6 +55,23 @@
       </table>
     </div>
     <p class="note">Plafond salarial : <span id="plafond"></span> M$. Changements : nombre utilisé cette saison.</p>
+    <h2 class="section-title">Choix de repêchage</h2>
+    <div class="card">
+      <table>
+        <thead>
+          <tr><th class="left">DG</th><th class="left">2027</th><th class="left">2028</th></tr>
+        </thead>
+        <tbody id="choix-body"></tbody>
+      </table>
+    </div>
+    <p class="note">Choix détenus, identifiés par le DG d'origine et la ronde.</p>
+  </section>
+
+  <section id="tab-historique" class="panel" hidden>
+    <div class="card">
+      <ul id="historique-list" class="history"></ul>
+    </div>
+    <p class="note">Changements, échanges et ballotages de la saison, plus récents d'abord. Les échanges sans date au journal ferment la liste.</p>
   </section>
 </main>
 
