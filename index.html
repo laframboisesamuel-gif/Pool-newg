@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le Pool NewG</title>
+<meta name="description" content="Classement et actifs du pool de hockey Le Pool NewG, saison 2026-27.">
+<meta name="theme-color" content="#0b1622">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Pool de hockey · <span id="saison"></span></p>
+    <h1>Le Pool NewG</h1>
+    <p class="photo">Photo du <span id="photo"></span></p>
+    <div id="podium" class="podium" aria-label="Trois premiers au classement"></div>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <button role="tab" data-tab="classement" aria-selected="true">Classement</button>
+  <button role="tab" data-tab="dgs" aria-selected="false">Les DG</button>
+  <button role="tab" data-tab="actifs" aria-selected="false">Actifs</button>
+</nav>
+
+<main>
+  <section id="tab-classement" class="panel">
+    <div class="card">
+      <table>
+        <thead>
+          <tr><th>#</th><th class="left">DG</th><th>Pts</th><th>PJ</th><th>Pts/match</th><th>Écart</th></tr>
+        </thead>
+        <tbody id="classement-body"></tbody>
+      </table>
+    </div>
+    <p class="note" id="source"></p>
+  </section>
+
+  <section id="tab-dgs" class="panel" hidden>
+    <div id="dg-chips" class="chips" role="tablist" aria-label="Choisir un DG"></div>
+    <div id="dg-detail" class="card detail"></div>
+  </section>
+
+  <section id="tab-actifs" class="panel" hidden>
+    <div class="card">
+      <table>
+        <thead>
+          <tr><th class="left">DG</th><th>Masse</th><th>Marge</th><th>Changements</th><th>Crédits 2027</th></tr>
+        </thead>
+        <tbody id="actifs-body"></tbody>
+      </table>
+    </div>
+    <p class="note">Plafond salarial : <span id="plafond"></span> M$. Changements : nombre utilisé cette saison.</p>
+  </section>
+</main>
+
+<footer>Le Pool NewG · mis à jour à chaque passe du pool</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
