@@ -1,1 +1,17 @@
-{"background_color":"#0b1622","display":"standalone","icons":[{"purpose":"any","sizes":"any","src":"icon.svg","type":"image/svg+xml"}],"lang":"fr","name":"Le Pool NewG","short_name":"Pool NewG","start_url":".","theme_color":"#0b1622"}
+{
+ "background_color": "#f4f4f6",
+ "display": "standalone",
+ "icons": [
+  {
+   "purpose": "any",
+   "sizes": "any",
+   "src": "icon.svg",
+   "type": "image/svg+xml"
+  }
+ ],
+ "lang": "fr",
+ "name": "Le Pool NewG",
+ "short_name": "Pool NewG",
+ "start_url": ".",
+ "theme_color": "#ffffff"
+}

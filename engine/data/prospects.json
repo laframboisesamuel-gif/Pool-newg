@@ -1,0 +1,894 @@
+{
+ "source": "Le Pool NewG, onglet Prospect Pools, relu le 29 décembre 2026",
+ "prospects": [
+  {
+   "player": "Brad Lambert",
+   "gm": "DAN",
+   "nhl_id": 8483471,
+   "pos": "F",
+   "club": "WPG"
+  },
+  {
+   "player": "Christian Kyrou",
+   "gm": "DAN",
+   "nhl_id": 8483470,
+   "pos": "D",
+   "club": "OTT"
+  },
+  {
+   "player": "Owen Pickering",
+   "gm": "DAN",
+   "nhl_id": 8483503,
+   "pos": "D",
+   "club": "PIT"
+  },
+  {
+   "player": "Colby Barlow",
+   "gm": "DAN",
+   "nhl_id": 8484143,
+   "pos": "F",
+   "club": "WPG"
+  },
+  {
+   "player": "Andrew Cristall",
+   "gm": "DAN",
+   "nhl_id": 8484159,
+   "pos": "F",
+   "club": "WSH"
+  },
+  {
+   "player": "Dmitri Simashev",
+   "gm": "DAN",
+   "nhl_id": 8484386,
+   "pos": "D",
+   "club": "UTA"
+  },
+  {
+   "player": "Carter Yakemchuk",
+   "gm": "DAN",
+   "nhl_id": 8484759,
+   "pos": "D",
+   "club": "OTT"
+  },
+  {
+   "player": "Porter Martone",
+   "gm": "DAN",
+   "nhl_id": 8485406,
+   "pos": "F",
+   "club": "PHI"
+  },
+  {
+   "player": "Cole Reschny",
+   "gm": "DAN",
+   "nhl_id": 8485371,
+   "pos": "F",
+   "club": "CGY"
+  },
+  {
+   "player": "Kashawn Aitcheson",
+   "gm": "DAN",
+   "nhl_id": 8485352,
+   "pos": "D",
+   "club": "NYI"
+  },
+  {
+   "player": "Ryker Lee",
+   "gm": "DAN",
+   "nhl_id": 8485411,
+   "pos": "F",
+   "club": "NSH"
+  },
+  {
+   "player": "Ryan Roobroeck",
+   "gm": "DAN",
+   "nhl_id": 8486089,
+   "pos": "F",
+   "club": "CHI"
+  },
+  {
+   "player": "Ethan Beltchez",
+   "gm": "DAN",
+   "nhl_id": 8486022,
+   "pos": "F",
+   "club": "UTA"
+  },
+  {
+   "player": "Marco Kasper",
+   "gm": "GAB",
+   "nhl_id": 8483464,
+   "pos": "F",
+   "club": "DET"
+  },
+  {
+   "player": "Gleb Trikozov",
+   "gm": "GAB",
+   "nhl_id": 8483519,
+   "pos": "F",
+   "club": "CAR"
+  },
+  {
+   "player": "Luca Del Bel Belluz",
+   "gm": "GAB",
+   "nhl_id": 8483432,
+   "pos": "F",
+   "club": "CBJ"
+  },
+  {
+   "player": "Dalibor Dvorsky",
+   "gm": "GAB",
+   "nhl_id": 8484164,
+   "pos": "F",
+   "club": "STL"
+  },
+  {
+   "player": "Konsta Helenius",
+   "gm": "GAB",
+   "nhl_id": 8484797,
+   "pos": "F",
+   "club": "BUF"
+  },
+  {
+   "player": "Carter Bear",
+   "gm": "GAB",
+   "nhl_id": 8485362,
+   "pos": "F",
+   "club": "DET"
+  },
+  {
+   "player": "Radim Mrtka",
+   "gm": "GAB",
+   "nhl_id": 8485404,
+   "pos": "D",
+   "club": "BUF"
+  },
+  {
+   "player": "Lynden Lakovic",
+   "gm": "GAB",
+   "nhl_id": 8485412,
+   "pos": "F",
+   "club": "WSH"
+  },
+  {
+   "player": "Alberts Smits",
+   "gm": "GAB",
+   "nhl_id": 8485957,
+   "pos": "D",
+   "club": "NYR"
+  },
+  {
+   "player": "Liam Ruck",
+   "gm": "GAB",
+   "nhl_id": 8486091,
+   "pos": "F",
+   "club": "PIT"
+  },
+  {
+   "player": "Jonas Lagerberg Hoen",
+   "gm": "GAB",
+   "nhl_id": 8486057,
+   "pos": "F",
+   "club": "OTT"
+  },
+  {
+   "player": "Ivan Miroshnichenko",
+   "gm": "JÉ",
+   "nhl_id": 8483491,
+   "pos": "F",
+   "club": "WSH"
+  },
+  {
+   "player": "Rutger Mcgroarty",
+   "gm": "JÉ",
+   "nhl_id": 8483487,
+   "pos": "F",
+   "club": "PIT"
+  },
+  {
+   "player": "Eduard Sale",
+   "gm": "JÉ",
+   "nhl_id": 8484222,
+   "pos": "F",
+   "club": "SEA"
+  },
+  {
+   "player": "Charlie Stramel",
+   "gm": "JÉ",
+   "nhl_id": 8484231,
+   "pos": "F",
+   "club": "MIN"
+  },
+  {
+   "player": "Otto Stenberg",
+   "gm": "JÉ",
+   "nhl_id": 8484230,
+   "pos": "F",
+   "club": "STL"
+  },
+  {
+   "player": "Bradly Nadeau",
+   "gm": "JÉ",
+   "nhl_id": 8484203,
+   "pos": "F",
+   "club": "CAR"
+  },
+  {
+   "player": "Artyom Levshunov",
+   "gm": "JÉ",
+   "nhl_id": 8484783,
+   "pos": "D",
+   "club": "CHI"
+  },
+  {
+   "player": "Adam Jiricek",
+   "gm": "JÉ",
+   "nhl_id": 8484790,
+   "pos": "D",
+   "club": "STL"
+  },
+  {
+   "player": "Cole Beaudoin",
+   "gm": "JÉ",
+   "nhl_id": 8484786,
+   "pos": "F",
+   "club": "NYR"
+  },
+  {
+   "player": "Sam O'Reilly",
+   "gm": "JÉ",
+   "nhl_id": 8484770,
+   "pos": "F",
+   "club": "TBL"
+  },
+  {
+   "player": "Brady Martin",
+   "gm": "JÉ",
+   "nhl_id": 8485405,
+   "pos": "F",
+   "club": "NSH"
+  },
+  {
+   "player": "Roger McQueen",
+   "gm": "JÉ",
+   "nhl_id": 8485400,
+   "pos": "F",
+   "club": "ANA"
+  },
+  {
+   "player": "Justin Carbonneau",
+   "gm": "JÉ",
+   "nhl_id": 8485382,
+   "pos": "F",
+   "club": "STL"
+  },
+  {
+   "player": "Alexander Zharovsky",
+   "gm": "JÉ",
+   "nhl_id": 8485562,
+   "pos": "F",
+   "club": "MTL"
+  },
+  {
+   "player": "Braeden Cootes",
+   "gm": "JÉ",
+   "nhl_id": 8485385,
+   "pos": "F",
+   "club": "VAN"
+  },
+  {
+   "player": "JP Hurlebert",
+   "gm": "JÉ",
+   "nhl_id": 8486049,
+   "pos": "F",
+   "club": "DET"
+  },
+  {
+   "player": "Tommy Bleyl",
+   "gm": "JÉ",
+   "nhl_id": 8486026,
+   "pos": "D",
+   "club": "NSH"
+  },
+  {
+   "player": "Isaac Howard",
+   "gm": "MARCO",
+   "nhl_id": 8483455,
+   "pos": "F",
+   "club": "EDM"
+  },
+  {
+   "player": "Pavel Mintyukov",
+   "gm": "MARCO",
+   "nhl_id": 8483490,
+   "pos": "D",
+   "club": "ANA"
+  },
+  {
+   "player": "Danila Yurov",
+   "gm": "MARCO",
+   "nhl_id": 8483525,
+   "pos": "F",
+   "club": "MIN"
+  },
+  {
+   "player": "Jagger Firkus",
+   "gm": "MARCO",
+   "nhl_id": 8483442,
+   "pos": "F",
+   "club": "SEA"
+  },
+  {
+   "player": "Nate Danielson",
+   "gm": "MARCO",
+   "nhl_id": 8484160,
+   "pos": "F",
+   "club": "DET"
+  },
+  {
+   "player": "Cayden Lindstrom",
+   "gm": "MARCO",
+   "nhl_id": 8484780,
+   "pos": "F",
+   "club": "CBJ"
+  },
+  {
+   "player": "Zayne Parekh",
+   "gm": "MARCO",
+   "nhl_id": 8484768,
+   "pos": "D",
+   "club": "CGY"
+  },
+  {
+   "player": "Berkly Catton",
+   "gm": "MARCO",
+   "nhl_id": 8484800,
+   "pos": "F",
+   "club": "SEA"
+  },
+  {
+   "player": "Michael Hage",
+   "gm": "MARCO",
+   "nhl_id": 8484799,
+   "pos": "F",
+   "club": "DET"
+  },
+  {
+   "player": "Liam Greentree",
+   "gm": "MARCO",
+   "nhl_id": 8484802,
+   "pos": "F",
+   "club": "NYR"
+  },
+  {
+   "player": "Terik Parascak",
+   "gm": "MARCO",
+   "nhl_id": 8484769,
+   "pos": "F",
+   "club": "WSH"
+  },
+  {
+   "player": "Andrew Basha",
+   "gm": "MARCO",
+   "nhl_id": 8484782,
+   "pos": "F",
+   "club": "CGY"
+  },
+  {
+   "player": "Michael Misa",
+   "gm": "MARCO",
+   "nhl_id": 8485402,
+   "pos": "F",
+   "club": "SJS"
+  },
+  {
+   "player": "Ben Kindel",
+   "gm": "MARCO",
+   "nhl_id": 8485414,
+   "pos": "F",
+   "club": "PIT"
+  },
+  {
+   "player": "Cameron Reid",
+   "gm": "MARCO",
+   "nhl_id": 8475349,
+   "pos": "F",
+   "club": "NSH"
+  },
+  {
+   "player": "Pyotr Andrey Anov",
+   "gm": "MARCO",
+   "nhl_id": 8485560,
+   "pos": "G",
+   "club": "CBJ"
+  },
+  {
+   "player": "Markus Ruck",
+   "gm": "MARCO",
+   "nhl_id": 8486092,
+   "pos": "F",
+   "club": "PIT"
+  },
+  {
+   "player": "Maddox Dagenais",
+   "gm": "MARCO",
+   "nhl_id": 8486033,
+   "pos": "F",
+   "club": "STL"
+  },
+  {
+   "player": "Noah Ostlund",
+   "gm": "MAX",
+   "nhl_id": 8483500,
+   "pos": "F",
+   "club": "BUF"
+  },
+  {
+   "player": "Mikhail Gulyayev",
+   "gm": "MAX",
+   "nhl_id": 8484389,
+   "pos": "D",
+   "club": "COL"
+  },
+  {
+   "player": "Oliver Moore",
+   "gm": "MAX",
+   "nhl_id": 8484197,
+   "pos": "F",
+   "club": "CHI"
+  },
+  {
+   "player": "Timur Mukhanov",
+   "gm": "MAX",
+   "nhl_id": 8484445,
+   "pos": "F",
+   "club": "CAR"
+  },
+  {
+   "player": "Jayden Perron",
+   "gm": "MAX",
+   "nhl_id": 8484211,
+   "pos": "F",
+   "club": "CAR"
+  },
+  {
+   "player": "Teddy Stiga",
+   "gm": "MAX",
+   "nhl_id": 8484856,
+   "pos": "F",
+   "club": "NSH"
+  },
+  {
+   "player": "Alfons Freij",
+   "gm": "MAX",
+   "nhl_id": 8484854,
+   "pos": "D",
+   "club": "WPG"
+  },
+  {
+   "player": "Ilya Nabokov",
+   "gm": "MAX",
+   "nhl_id": 8484996,
+   "pos": "G",
+   "club": "COL"
+  },
+  {
+   "player": "Victor Eklund",
+   "gm": "MAX",
+   "nhl_id": 8485388,
+   "pos": "F",
+   "club": "NYI"
+  },
+  {
+   "player": "Cullen Potter",
+   "gm": "MAX",
+   "nhl_id": 8485376,
+   "pos": "F",
+   "club": "CGY"
+  },
+  {
+   "player": "Filip Ekberg",
+   "gm": "MAX",
+   "nhl_id": 8485688,
+   "pos": "F",
+   "club": "CAR"
+  },
+  {
+   "player": "Mason West",
+   "gm": "MAX",
+   "nhl_id": 8485353,
+   "pos": "F",
+   "club": "CHI"
+  },
+  {
+   "player": "Tynan Lawrence",
+   "gm": "MAX",
+   "nhl_id": 8486059,
+   "pos": "F",
+   "club": "STL"
+  },
+  {
+   "player": "Xavier Villeneuve",
+   "gm": "MAX",
+   "nhl_id": 8486113,
+   "pos": "D",
+   "club": "CHI"
+  },
+  {
+   "player": "Mathis Preston",
+   "gm": "MAX",
+   "nhl_id": 8486085,
+   "pos": "F",
+   "club": "ANA"
+  },
+  {
+   "player": "Liam Ohgren",
+   "gm": "SAM",
+   "nhl_id": 8483499,
+   "pos": "F",
+   "club": "VAN"
+  },
+  {
+   "player": "Rieger Lorenz",
+   "gm": "SAM",
+   "nhl_id": 8483478,
+   "pos": "F",
+   "club": "MIN"
+  },
+  {
+   "player": "Matvei Michkov",
+   "gm": "SAM",
+   "nhl_id": 8484387,
+   "pos": "F",
+   "club": "PHI"
+  },
+  {
+   "player": "Matthew Wood",
+   "gm": "SAM",
+   "nhl_id": 8484241,
+   "pos": "F",
+   "club": "SEA"
+  },
+  {
+   "player": "Quentin Musty",
+   "gm": "SAM",
+   "nhl_id": 8484200,
+   "pos": "F",
+   "club": "SJS"
+  },
+  {
+   "player": "Gabe Perreault",
+   "gm": "SAM",
+   "nhl_id": 8484210,
+   "pos": "F",
+   "club": "NYR"
+  },
+  {
+   "player": "Gavin Brindley",
+   "gm": "SAM",
+   "nhl_id": 8484149,
+   "pos": "F",
+   "club": "COL"
+  },
+  {
+   "player": "Zeev Buium",
+   "gm": "SAM",
+   "nhl_id": 8484798,
+   "pos": "D",
+   "club": "VAN"
+  },
+  {
+   "player": "Sam Dickinson",
+   "gm": "SAM",
+   "nhl_id": 8484806,
+   "pos": "D",
+   "club": "SJS"
+  },
+  {
+   "player": "Igor Chernyshov",
+   "gm": "SAM",
+   "nhl_id": 8484994,
+   "pos": "F",
+   "club": "SJS"
+  },
+  {
+   "player": "Cameron Schmidt",
+   "gm": "SAM",
+   "nhl_id": 8485363,
+   "pos": "F",
+   "club": "DAL"
+  },
+  {
+   "player": "Henry Brzustewicz",
+   "gm": "SAM",
+   "nhl_id": 8485381,
+   "pos": "D",
+   "club": "LAK"
+  },
+  {
+   "player": "Chase Reid",
+   "gm": "SAM",
+   "nhl_id": 8486087,
+   "pos": "D",
+   "club": "SEA"
+  },
+  {
+   "player": "Viggo Björck",
+   "gm": "SAM",
+   "nhl_id": 8486025,
+   "pos": "F",
+   "club": "WPG"
+  },
+  {
+   "player": "Nikita Klepov",
+   "gm": "SAM",
+   "nhl_id": 8486052,
+   "pos": "F",
+   "club": "ANA"
+  },
+  {
+   "player": "Yegor Shilov",
+   "gm": "SAM",
+   "nhl_id": 8486099,
+   "pos": "F",
+   "club": "COL"
+  },
+  {
+   "player": "Shane Wright",
+   "gm": "ALEX",
+   "nhl_id": 8483524,
+   "pos": "F",
+   "club": "NSH"
+  },
+  {
+   "player": "Matt Savoie",
+   "gm": "ALEX",
+   "nhl_id": 8483512,
+   "pos": "F",
+   "club": "EDM"
+  },
+  {
+   "player": "Kevin Korchinski",
+   "gm": "ALEX",
+   "nhl_id": 8483466,
+   "pos": "D",
+   "club": "CHI"
+  },
+  {
+   "player": "Denton Mateychuck",
+   "gm": "ALEX",
+   "nhl_id": 8483485,
+   "pos": "D",
+   "club": "CBJ"
+  },
+  {
+   "player": "Lian Bichsel",
+   "gm": "ALEX",
+   "nhl_id": 8483425,
+   "pos": "D",
+   "club": "DAL"
+  },
+  {
+   "player": "Ryan Leonard",
+   "gm": "ALEX",
+   "nhl_id": 8484186,
+   "pos": "F",
+   "club": "WSH"
+  },
+  {
+   "player": "Brayden Yager",
+   "gm": "ALEX",
+   "nhl_id": 8484242,
+   "pos": "F",
+   "club": "WPG"
+  },
+  {
+   "player": "Ethan Gauthier",
+   "gm": "ALEX",
+   "nhl_id": 8484173,
+   "pos": "F",
+   "club": "TBL"
+  },
+  {
+   "player": "Daniil But",
+   "gm": "ALEX",
+   "nhl_id": 8484388,
+   "pos": "F",
+   "club": "UTA"
+  },
+  {
+   "player": "Samuel Honzek",
+   "gm": "ALEX",
+   "nhl_id": 8484180,
+   "pos": "F",
+   "club": "CGY"
+  },
+  {
+   "player": "Tij Iginla",
+   "gm": "ALEX",
+   "nhl_id": 8484795,
+   "pos": "F",
+   "club": "UTA"
+  },
+  {
+   "player": "Trevor Connelly",
+   "gm": "ALEX",
+   "nhl_id": 8484803,
+   "pos": "F",
+   "club": "VGK"
+  },
+  {
+   "player": "Anton Silayev",
+   "gm": "ALEX",
+   "nhl_id": 8484987,
+   "pos": "D",
+   "club": "NJD"
+  },
+  {
+   "player": "Yegor Surin",
+   "gm": "ALEX",
+   "nhl_id": 8484993,
+   "pos": "F",
+   "club": "NSH"
+  },
+  {
+   "player": "Matvei Gridin",
+   "gm": "ALEX",
+   "nhl_id": 8484860,
+   "pos": "F",
+   "club": "CGY"
+  },
+  {
+   "player": "Anton Frondell",
+   "gm": "ALEX",
+   "nhl_id": 8485391,
+   "pos": "F",
+   "club": "CHI"
+  },
+  {
+   "player": "Jake O'Brien",
+   "gm": "ALEX",
+   "nhl_id": 8485383,
+   "pos": "F",
+   "club": "SEA"
+  },
+  {
+   "player": "Jack Nesbitt",
+   "gm": "ALEX",
+   "nhl_id": 8485409,
+   "pos": "F",
+   "club": "PHI"
+  },
+  {
+   "player": "Caleb Malhotra",
+   "gm": "ALEX",
+   "nhl_id": 8486065,
+   "pos": "F",
+   "club": "VAN"
+  },
+  {
+   "player": "Daxon Rudolph",
+   "gm": "ALEX",
+   "nhl_id": 8486093,
+   "pos": "D",
+   "club": "BUF"
+  },
+  {
+   "player": "Wyatt Cullen",
+   "gm": "ALEX",
+   "nhl_id": 8486032,
+   "pos": "F",
+   "club": "NSH"
+  },
+  {
+   "player": "Alexander Command",
+   "gm": "ALEX",
+   "nhl_id": 8486030,
+   "pos": "F",
+   "club": "WPG"
+  },
+  {
+   "player": "David Jiricek",
+   "gm": "RAF",
+   "nhl_id": 8483460,
+   "pos": "D",
+   "club": "PHI"
+  },
+  {
+   "player": "Conor Geekie",
+   "gm": "RAF",
+   "nhl_id": 8483447,
+   "pos": "F",
+   "club": "TBL"
+  },
+  {
+   "player": "David Reinbacher",
+   "gm": "RAF",
+   "nhl_id": 8484220,
+   "pos": "D",
+   "club": "MTL"
+  },
+  {
+   "player": "Tom Willander",
+   "gm": "RAF",
+   "nhl_id": 8484240,
+   "pos": "D",
+   "club": "VAN"
+  },
+  {
+   "player": "Cole Eiserman",
+   "gm": "RAF",
+   "nhl_id": 8484807,
+   "pos": "F",
+   "club": "NYI"
+  },
+  {
+   "player": "Jett Luchanko",
+   "gm": "RAF",
+   "nhl_id": 8484779,
+   "pos": "F",
+   "club": "PHI"
+  },
+  {
+   "player": "Michael Brandsegg-Nygard",
+   "gm": "RAF",
+   "nhl_id": 8484794,
+   "pos": "F",
+   "club": "DET"
+  },
+  {
+   "player": "Caleb Desnoyers",
+   "gm": "RAF",
+   "nhl_id": 8485387,
+   "pos": "F",
+   "club": "UTA"
+  },
+  {
+   "player": "Jackson Smith",
+   "gm": "RAF",
+   "nhl_id": 8485361,
+   "pos": "D",
+   "club": "CBJ"
+  },
+  {
+   "player": "Ivan Ryabkin",
+   "gm": "RAF",
+   "nhl_id": 8485368,
+   "pos": "F",
+   "club": "CAR"
+  },
+  {
+   "player": "Bill Zonnon",
+   "gm": "RAF",
+   "nhl_id": 8485351,
+   "pos": "F",
+   "club": "PIT"
+  },
+  {
+   "player": "Will Horcoff",
+   "gm": "RAF",
+   "nhl_id": 8485415,
+   "pos": "F",
+   "club": "PIT"
+  },
+  {
+   "player": "Carson Carels",
+   "gm": "RAF",
+   "nhl_id": 8486029,
+   "pos": "D",
+   "club": "CGY"
+  },
+  {
+   "player": "Keaton Verhoeff",
+   "gm": "RAF",
+   "nhl_id": 8486112,
+   "pos": "D",
+   "club": "SJS"
+  },
+  {
+   "player": "Ilya Morozov",
+   "gm": "RAF",
+   "nhl_id": 8486068,
+   "pos": "F",
+   "club": "BUF"
+  }
+ ]
+}
