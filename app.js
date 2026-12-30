@@ -170,7 +170,7 @@
         return head + '<div class="card"><table class="evening-players">' +
           '<colgroup><col class="p-name"><col><col><col><col><col><col class="p-tg"></colgroup>' +
           "<thead><tr><th class=\"left\">Joueur</th><th>B / V</th><th>A / D</th>" +
-          "<th>TDC / BL</th><th>PTS</th><th>Tirs</th><th>TG / résultat</th></tr></thead>" +
+          "<th>TDC</th><th>PTS</th><th>Tirs</th><th>TG</th></tr></thead>" +
           "<tbody>" + playerRows(rows) + "</tbody></table></div>";
       }
       function showSoireeDg(nom) {
@@ -267,17 +267,39 @@
         }).join("") +
         "</tbody></table>";
     }
+    var masses = dgs.slice().sort(function (a, b) { return a.masse - b.masse; });
+    var masseMin = masses[0];
+    var masseMax = masses[masses.length - 1];
     function showDg(dg, rang) {
+      var rangMasse = masses.slice().reverse().findIndex(function (d) {
+        return d.nom === dg.nom;
+      }) + 1;
+      var positionMasse = masseMax.masse === masseMin.masse ? 50 :
+        Math.max(0, Math.min(100,
+          (dg.masse - masseMin.masse) / (masseMax.masse - masseMin.masse) * 100));
       detail.innerHTML =
         "<h2>" + esc(dg.nom) + "</h2>" +
         '<p class="sub">' + rang + (rang === 1 ? "er" : "e") + " au classement · " +
           (rang === 1 ? "en tête" : (leader.points - dg.points) + " pts derrière " + esc(leader.nom)) +
           " · Équipe " + esc(dg.equipe) + "</p>" +
+        '<div class="masse-panel">' +
+          '<div class="masse-head"><span class="masse-label">Masse salariale</span>' +
+          '<span class="masse-rank">' + rangMasse + (rangMasse === 1 ? "er" : "e") +
+            " / " + dgs.length + "</span></div>" +
+          '<div class="masse-value">' + fmt(dg.masse, 1) + " M$</div>" +
+          '<div class="masse-range"><i style="left:' + positionMasse + '%"></i></div>' +
+          '<div class="masse-minmax">' +
+            "<span>Min <strong>" + fmt(masseMin.masse, 1) + " M$</strong> · " +
+              esc(masseMin.nom) + "</span>" +
+            '<span class="masse-max">Max <strong>' + fmt(masseMax.masse, 1) +
+              " M$</strong> · " + esc(masseMax.nom) + "</span>" +
+          "</div>" +
+        "</div>" +
         '<div class="stats">' +
           stat("Points", dg.points) +
           stat("Pts/m", fmt(rythme(dg), 2)) +
           stat("PJ", dg.pj) +
-          stat("Masse salariale", fmt(dg.masse, 1) + " M$") +
+          stat("Marge", fmt(data.plafond - dg.masse, 1) + " M$") +
           stat("Changements utilisés", dg.changements) +
           stat("Crédits 2027", dg.credits2027) +
         "</div>" +
@@ -285,14 +307,19 @@
         rosterTable("Banc", dg.alignement.banc) +
         rosterTable("LTIR", dg.alignement.ltir);
       Array.prototype.forEach.call(chips.children, function (btn) {
-        btn.setAttribute("aria-selected", btn.textContent === dg.nom ? "true" : "false");
+        btn.setAttribute("aria-selected", btn.dataset.dg === dg.nom ? "true" : "false");
       });
     }
-    dgs.forEach(function (dg, i) {
+    var ordreDg = ["Sam", "Max", "Marco", "Jé", "Alex", "Raf", "Gab", "Dan"];
+    ordreDg.forEach(function (nom) {
+      var rang = dgs.findIndex(function (d) { return d.nom === nom; });
+      if (rang < 0) return;
+      var dg = dgs[rang];
       var btn = document.createElement("button");
       btn.textContent = dg.nom;
+      btn.dataset.dg = dg.nom;
       btn.setAttribute("role", "tab");
-      btn.addEventListener("click", function () { showDg(dg, i + 1); });
+      btn.addEventListener("click", function () { showDg(dg, rang + 1); });
       chips.appendChild(btn);
     });
     showDg(dgs[0], 1);

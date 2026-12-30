@@ -7,14 +7,15 @@
 <meta name="description" content="Sommaire et actifs du pool de hockey Le Pool NewG, saison 2026-27.">
 <meta name="theme-color" content="#ffffff">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="logo.svg">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="hero">
   <div class="hero-inner">
     <div class="hero-top">
-      <div class="brand"><svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Logo Le Pool NewG"><rect width="64" height="64" rx="16" fill="#0a5bd3"/><g fill="#ffffff"><circle cx="32" cy="14" r="3.2"/><circle cx="45" cy="19" r="3.2"/><circle cx="50" cy="32" r="3.2"/><circle cx="45" cy="45" r="3.2"/><circle cx="32" cy="50" r="3.2"/><circle cx="19" cy="45" r="3.2"/><circle cx="14" cy="32" r="3.2"/><circle cx="19" cy="19" r="3.2"/></g><ellipse cx="32" cy="35" rx="11" ry="7" fill="#191919"/><ellipse cx="32" cy="31" rx="11" ry="7" fill="#ffffff"/><path d="M24 27l16 8" stroke="#0a5bd3" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="31" r="2.6" fill="#d4a017"/></svg><h1>Le Pool NewG</h1></div>
+      <div class="brand"><img class="logo" src="logo.svg" alt="Logo Le Pool NewG" width="40" height="40"><h1>Le Pool NewG</h1></div>
       <label class="saison-picker">
         <span class="sr-only">Saison</span>
         <select id="saison-select" aria-label="Choisir la saison"></select>
@@ -25,14 +26,15 @@
 </header>
 
 <nav class="tabs" role="tablist" aria-label="Sections">
-  <button role="tab" data-tab="sommaire" aria-selected="true">Sommaire</button>
-  <button role="tab" data-tab="dgs" aria-selected="false">Les DG</button>
-  <button role="tab" data-tab="actifs" aria-selected="false">Actifs</button>
-  <button role="tab" data-tab="historique" aria-selected="false">Historique</button>
+  <button role="tab" data-tab="sommaire" aria-selected="true" aria-label="Sommaire" title="Sommaire"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 4l8 7.5M6.5 9.5V20h11V9.5"/></svg><span class="sr-only">Sommaire</span></button>
+  <button role="tab" data-tab="dgs" aria-selected="false" aria-label="Les DG" title="Les DG"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.2"/><path d="M3.5 19.5c.8-3 2.9-4.5 5.5-4.5s4.7 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.6"/><path d="M16.2 15.2c2.2.2 3.8 1.6 4.4 4"/></svg><span class="sr-only">Les DG</span></button>
+  <button role="tab" data-tab="actifs" aria-selected="false" aria-label="Actifs" title="Actifs"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="11.5" rx="2.5"/><path d="M9 8V6.8A2.3 2.3 0 0 1 11.3 4.5h1.4A2.3 2.3 0 0 1 15 6.8V8M3.5 13h17"/></svg><span class="sr-only">Actifs</span></button>
+  <button role="tab" data-tab="historique" aria-selected="false" aria-label="Historique" title="Historique"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 1 2.2 5.3M4.5 12V7.8M4.5 12h4.2M12 8.5V12l2.8 1.8"/></svg><span class="sr-only">Historique</span></button>
 </nav>
 
 <main>
   <section id="tab-sommaire" class="panel">
+    <h2 class="section-title classement-title">Classement général</h2>
     <div class="card">
       <table class="standings">
         <colgroup><col class="c-rank"><col class="c-dg"><col class="c-pts"><col class="c-pj"><col class="c-rate"><col class="c-gap"></colgroup>
@@ -52,7 +54,7 @@
         <table class="evening-standings">
           <colgroup><col class="e-dg"><col class="e-pts"><col class="e-mj"><col class="e-rate"></colgroup>
           <thead>
-            <tr><th class="left">DG</th><th>Pts · soir</th><th>M · soir</th><th>Pts/m</th></tr>
+            <tr><th class="left">DG</th><th>Pts</th><th>M</th><th>Pts/m</th></tr>
           </thead>
           <tbody id="soiree-classement-body"></tbody>
         </table>
@@ -71,7 +73,7 @@
   </section>
 
   <section id="tab-dgs" class="panel" hidden>
-    <div id="dg-chips" class="chips" role="tablist" aria-label="Choisir un DG"></div>
+    <div id="dg-chips" class="chips dg-chips" role="tablist" aria-label="Choisir un DG"></div>
     <div id="dg-detail" class="card detail"></div>
   </section>
 
@@ -79,7 +81,7 @@
     <div class="card">
       <table>
         <thead>
-          <tr><th class="left">DG</th><th>Masse</th><th>Marge</th><th>Changements</th><th>Crédits 2027</th></tr>
+          <tr><th class="left">DG</th><th>Masse</th><th>Marge</th><th>Chg.</th><th>Créd. 27</th></tr>
         </thead>
         <tbody id="actifs-body"></tbody>
       </table>
