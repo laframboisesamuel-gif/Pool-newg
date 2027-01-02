@@ -4,9 +4,9 @@
 // Aucune donnée personnelle : prénoms des DG et chiffres du pool seulement.
 window.POOL_DATA = {
  "saison": "2026-27",
- "photo": "1 janvier 2027",
+ "photo": "2 janvier 2027",
  "coupure": "2027-01-01",
- "genereLe": "2027-01-01T21:59:03-05:00",
+ "genereLe": "2027-01-02T04:56:39-05:00",
  "source": "Classement officiel. Calcul maison depuis l'API de la LNH, changements effectifs à la date inscrite au journal.",
  "plafond": 156.0,
  "soiree": {
